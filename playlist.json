@@ -3,51 +3,183 @@
   "description": "Radio 100 og MyROCK – seneste 24 timer",
   "tracklist": [
     {
-      "title": "Please Don't Dance With Me",
+      "title": "Ham Med Guitaren",
       "artists": [
-        "Superloader"
+        "Christopher"
       ]
     },
     {
-      "title": "Billie Jean",
+      "title": "It's My Life",
       "artists": [
-        "Michael Jackson"
+        "No Doubt"
       ]
     },
     {
-      "title": "R.i.p.",
+      "title": "You Know My Name",
       "artists": [
-        "Motionless In White ft. Skylar Grey"
+        "Chris Cornell"
       ]
     },
     {
-      "title": "All I Want For Christmas Is You",
+      "title": "Julehjertets Hemmelighed",
       "artists": [
-        "Mariah Carey"
+        "Malte Ebert"
       ]
     },
     {
-      "title": "In Too Deep",
+      "title": "Come As You Are",
       "artists": [
-        "Sum 41"
+        "Nirvana"
       ]
     },
     {
-      "title": "Radio",
+      "title": "Raise Your Glass",
       "artists": [
-        "Rammstein"
+        "P!nk"
       ]
     },
     {
-      "title": "Fighter",
+      "title": "Let's Get The Party Started",
       "artists": [
-        "Christina Aguilera"
+        "Tom Morello ft. Bring Me The Horizon"
       ]
     },
     {
-      "title": "Maybellene I Hofteholder",
+      "title": "Follow Me",
       "artists": [
-        "Volbeat"
+        "Uncle Kracker"
+      ]
+    },
+    {
+      "title": "Cut",
+      "artists": [
+        "Black Veil Brides ft. Lilith Czar"
+      ]
+    },
+    {
+      "title": "Portugal",
+      "artists": [
+        "Benjamin Hav"
+      ]
+    },
+    {
+      "title": "Rattle The Cage",
+      "artists": [
+        "Nickelback ft. John 5"
+      ]
+    },
+    {
+      "title": "Sprækker",
+      "artists": [
+        "Rasmus Seebach ft. SØN"
+      ]
+    },
+    {
+      "title": "Take On Me",
+      "artists": [
+        "A-Ha"
+      ]
+    },
+    {
+      "title": "Toxicity",
+      "artists": [
+        "System Of A Down"
+      ]
+    },
+    {
+      "title": "Wicked Garden",
+      "artists": [
+        "Stone Temple Pilots"
+      ]
+    },
+    {
+      "title": "Counting Stars",
+      "artists": [
+        "OneRepublic"
+      ]
+    },
+    {
+      "title": "I Want It All",
+      "artists": [
+        "rise against"
+      ]
+    },
+    {
+      "title": "Inside the Fire",
+      "artists": [
+        "Disturbed"
+      ]
+    },
+    {
+      "title": "My Only Wish",
+      "artists": [
+        "Britney Spears"
+      ]
+    },
+    {
+      "title": "One Night In Bangkok",
+      "artists": [
+        "Murray Head"
+      ]
+    },
+    {
+      "title": "Chasing Ghosts",
+      "artists": [
+        "Love Adrenaline"
+      ]
+    },
+    {
+      "title": "Kommer igen",
+      "artists": [
+        "Nik and Jay"
+      ]
+    },
+    {
+      "title": "Black Rose",
+      "artists": [
+        "Volbeat ft. Danko Jones"
+      ]
+    },
+    {
+      "title": "Superheroes",
+      "artists": [
+        "The Script"
+      ]
+    },
+    {
+      "title": "Nevermore",
+      "artists": [
+        "Siamese"
+      ]
+    },
+    {
+      "title": "Jul i Angora",
+      "artists": [
+        "Drengene fra Angora"
+      ]
+    },
+    {
+      "title": "Teenage Dirtbag",
+      "artists": [
+        "Wheatus"
+      ]
+    },
+    {
+      "title": "Solhverv",
+      "artists": [
+        "Lord Siva"
+      ]
+    },
+    {
+      "title": "Scales Are Falling",
+      "artists": [
+        "Alter Bridge"
+      ]
+    },
+    {
+      "title": "Complicated",
+      "artists": [
+        "Avril Lavigne"
       ]
     }
   ]
