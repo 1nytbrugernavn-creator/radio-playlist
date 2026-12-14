@@ -14,18 +14,8 @@ STATIONS = {
     "MyROCK": "https://onlineradiobox.com/dk/myrock/playlist/",
 }
 
-BLOCKED_ARTISTS = [
-    "abba",
-    "boney m",
-    "phil collins",
-]
-
+BLOCKED_ARTISTS = ["abba", "boney m", "phil collins"]
 PLAYLIST_NAME = "Radio 100 + MyROCK – Sidste 24 timer"
-
-
-def is_blocked(artist, full_line):
-    text = (artist + " " + full_line).casefold()
-    return any(name in text for name in BLOCKED_ARTISTS)
 
 
 def fetch_station(station, url, now):
@@ -37,36 +27,43 @@ def fetch_station(station, url, now):
     response.raise_for_status()
 
     soup = BeautifulSoup(response.text, "html.parser")
-    lines = soup.get_text("\n", strip=True).splitlines()
+
+    # Saml HTML-teksten, så tid og sang ikke bliver splittet op
+    page_text = soup.get_text(" ", strip=True)
+
+    # Find alle klokkeslæt i spillelisten
+    times = list(re.finditer(r'(?<!\d)(\d{1,2}):(\d{2})\s*\|', page_text))
 
     tracks = []
     current_date = now.date()
     previous_minutes = None
 
-    for line in lines:
-        line = line.strip()
-
-        # Eksempel: 18:03 | Sangtitel - Kunstner
-        match = re.match(
-            r"^(\d{1,2}):(\d{2})\s*\|\s*(.+?)\s+-\s+(.+?)$",
-            line
-        )
-
-        if not match:
-            continue
-
+    for index, match in enumerate(times):
         hour = int(match.group(1))
         minute = int(match.group(2))
-        title = match.group(3).strip()
-        artist = match.group(4).strip()
 
         if hour > 23 or minute > 59:
             continue
 
+        start = match.end()
+        end = times[index + 1].start() if index + 1 < len(times) else len(page_text)
+        song_text = page_text[start:end].strip()
+
+        # Fjern eventuel tekst efter sidste sang
+        song_text = song_text.split("  ", 1)[0].strip()
+
+        if " - " not in song_text:
+            continue
+
+        title, artist = song_text.rsplit(" - ", 1)
+        title = title.strip()
+        artist = artist.strip()
+
+        if not title or not artist:
+            continue
+
         minutes = hour * 60 + minute
 
-        # Listen går fra nyere til ældre.
-        # Når klokkeslættet stiger, er vi gået en dag tilbage.
         if previous_minutes is not None and minutes > previous_minutes:
             current_date -= timedelta(days=1)
 
@@ -84,14 +81,13 @@ def fetch_station(station, url, now):
         if not (now - timedelta(hours=24) <= played <= now):
             continue
 
-        if is_blocked(artist, line):
+        if any(blocked in artist.casefold() for blocked in BLOCKED_ARTISTS):
             print(f"Udelukket: {artist} - {title}")
             continue
 
         tracks.append({
             "title": title,
             "artists": [artist],
-            "station": station,
             "played": played
         })
 
@@ -104,10 +100,8 @@ def main():
     all_tracks = []
 
     for station, url in STATIONS.items():
-        tracks = fetch_station(station, url, now)
-        all_tracks.extend(tracks)
+        all_tracks.extend(fetch_station(station, url, now))
 
-    # Fjern dubletter
     unique = {}
 
     for track in all_tracks:
@@ -115,11 +109,9 @@ def main():
             track["title"].casefold(),
             track["artists"][0].casefold()
         )
-
         if key not in unique:
             unique[key] = track
 
-    # Nyeste numre først
     sorted_tracks = sorted(
         unique.values(),
         key=lambda track: track["played"],
@@ -144,7 +136,6 @@ def main():
     )
 
     print(f"Samlet antal unikke numre: {len(sorted_tracks)}")
-    print("Playlisten er opdateret.")
 
 
 if __name__ == "__main__":
