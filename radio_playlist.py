@@ -2,70 +2,94 @@
 import json
 import re
 import requests
+
 from bs4 import BeautifulSoup
 from datetime import datetime, timedelta
-from zoneinfo import ZoneInfo
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
+
+# Dansk tidszone
 TZ = ZoneInfo("Europe/Copenhagen")
 
+# Radiostationer
 STATIONS = {
     "Radio 100": "https://onlineradiobox.com/dk/radio100/playlist/",
     "MyROCK": "https://onlineradiobox.com/dk/myrock/playlist/",
 }
 
-BLOCKED_ARTISTS = ["abba", "boney m", "phil collins"]
+# Kunstnere, der skal udelukkes
+BLOCKED_ARTISTS = [
+    "abba",
+    "boney m",
+    "phil collins",
+]
+
 PLAYLIST_NAME = "Radio 100 + MyROCK – Sidste 24 timer"
+
+OUTPUT_FILE = Path("playlist.json")
 
 
 def fetch_station(station, url, now):
+    print(f"\nHenter {station}...")
+
     response = requests.get(
         url,
-        headers={"User-Agent": "Mozilla/5.0"},
+        headers={
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
+                          "AppleWebKit/537.36 Chrome/120.0 Safari/537.36"
+        },
         timeout=30
     )
+
     response.raise_for_status()
 
     soup = BeautifulSoup(response.text, "html.parser")
 
-    # Saml HTML-teksten, så tid og sang ikke bliver splittet op
-    page_text = soup.get_text(" ", strip=True)
-
-    # Find alle klokkeslæt i spillelisten
-    times = list(re.finditer(r'(?<!\d)(\d{1,2}):(\d{2})\s*\|', page_text))
+    # Bevar linjeskift mellem elementerne på hjemmesiden
+    lines = soup.get_text("\n", strip=True).splitlines()
 
     tracks = []
     current_date = now.date()
     previous_minutes = None
 
-    for index, match in enumerate(times):
+    for line in lines:
+        line = line.strip()
+
+        # Find linjer med klokkeslæt og sangtitel
+        match = re.match(
+            r"^(\d{1,2}):(\d{2})\s*\|\s*(.+)$",
+            line
+        )
+
+        if not match:
+            continue
+
         hour = int(match.group(1))
         minute = int(match.group(2))
+        song_text = match.group(3).strip()
 
         if hour > 23 or minute > 59:
             continue
 
-        start = match.end()
-        end = times[index + 1].start() if index + 1 < len(times) else len(page_text)
-        song_text = page_text[start:end].strip()
-
-        # Fjern eventuel tekst efter sidste sang
-        song_text = song_text.split("  ", 1)[0].strip()
-
         if " - " not in song_text:
             continue
 
+        # Del titel og kunstner
         title, artist = song_text.rsplit(" - ", 1)
+
         title = title.strip()
         artist = artist.strip()
 
         if not title or not artist:
             continue
 
+        # Håndter skift over midnat
         minutes = hour * 60 + minute
 
-        if previous_minutes is not None and minutes > previous_minutes:
-            current_date -= timedelta(days=1)
+        if previous_minutes is not None:
+            if minutes > previous_minutes:
+                current_date -= timedelta(days=1)
 
         previous_minutes = minutes
 
@@ -78,20 +102,26 @@ def fetch_station(station, url, now):
             tzinfo=TZ
         )
 
+        # Kun de seneste 24 timer
         if not (now - timedelta(hours=24) <= played <= now):
             continue
 
-        if any(blocked in artist.casefold() for blocked in BLOCKED_ARTISTS):
+        # Udeluk bestemte kunstnere
+        artist_lower = artist.casefold()
+
+        if any(blocked in artist_lower for blocked in BLOCKED_ARTISTS):
             print(f"Udelukket: {artist} - {title}")
             continue
 
         tracks.append({
             "title": title,
-            "artists": [artist],
-            "played": played
+            "artist": artist,
+            "played": played,
+            "station": station
         })
 
-    print(f"{station}: {len(tracks)} numre hentet")
+    print(f"{station}: {len(tracks)} numre fundet")
+
     return tracks
 
 
@@ -100,42 +130,68 @@ def main():
     all_tracks = []
 
     for station, url in STATIONS.items():
-        all_tracks.extend(fetch_station(station, url, now))
+        tracks = fetch_station(station, url, now)
+        all_tracks.extend(tracks)
 
-    unique = {}
+    # Stop hvis der ikke er fundet numre.
+    # Den eksisterende playlist.json bevares.
+    if not all_tracks:
+        raise RuntimeError(
+            "Ingen numre fundet fra Radio 100 eller MyROCK. "
+            "Den eksisterende playliste er ikke blevet ændret."
+        )
+
+    # Fjern dubletter
+    unique_tracks = {}
 
     for track in all_tracks:
         key = (
             track["title"].casefold(),
-            track["artists"][0].casefold()
+            track["artist"].casefold()
         )
-        if key not in unique:
-            unique[key] = track
 
+        if key not in unique_tracks:
+            unique_tracks[key] = track
+        elif track["played"] > unique_tracks[key]["played"]:
+            unique_tracks[key] = track
+
+    # Nyeste numre først
     sorted_tracks = sorted(
-        unique.values(),
+        unique_tracks.values(),
         key=lambda track: track["played"],
         reverse=True
     )
 
+    # Soundiiz JSON-format
     output = {
         "title": PLAYLIST_NAME,
         "description": "Radio 100 og MyROCK – seneste 24 timer",
         "tracklist": [
             {
                 "title": track["title"],
-                "artists": track["artists"]
+                "artists": [track["artist"]]
             }
             for track in sorted_tracks
         ]
     }
 
-    Path("playlist.json").write_text(
+    OUTPUT_FILE.write_text(
         json.dumps(output, ensure_ascii=False, indent=2),
         encoding="utf-8"
     )
 
+    print("\n------------------------------")
+    print(f"Radio 100 + MyROCK")
     print(f"Samlet antal unikke numre: {len(sorted_tracks)}")
+    print("------------------------------")
+
+    for track in sorted_tracks:
+        print(
+            f'{track["played"].strftime("%H:%M")} '
+            f'- {track["artist"]} - {track["title"]}'
+        )
+
+    print("\nPlaylisten er opdateret.")
 
 
 if __name__ == "__main__":
