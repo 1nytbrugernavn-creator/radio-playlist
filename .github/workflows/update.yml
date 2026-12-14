@@ -4,13 +4,11 @@ name: Update Radio Playlist
 on:
   schedule:
     - cron: "0 5 * * *"
-
   workflow_dispatch:
 
 permissions:
   contents: write
 
-# Undgå at flere opdateringer kører samtidig
 concurrency:
   group: radio-playlist-update
   cancel-in-progress: false
@@ -38,7 +36,7 @@ jobs:
       - name: Generate playlist
         run: python radio_playlist.py
 
-      - name: Save playlist
+      - name: Save and push playlist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -52,6 +50,20 @@ jobs:
 
           git commit -m "Update radio playlist"
 
-          git pull --rebase origin main
+          for attempt in 1 2 3 4 5; do
+            echo "Push forsøg $attempt"
 
-          git push origin main
+            git fetch origin main
+
+            git rebase -X theirs origin/main
+
+            if git push origin HEAD:main; then
+              echo "Playlisten er gemt på GitHub"
+              exit 0
+            fi
+
+            sleep 3
+          done
+
+          echo "Kunne ikke pushe efter 5 forsøg"
+          exit 1
