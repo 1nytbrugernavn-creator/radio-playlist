@@ -4,6 +4,7 @@ name: Update Radio Playlist
 on:
   schedule:
     - cron: "0 5 * * *"
+
   workflow_dispatch:
 
 permissions:
@@ -34,36 +35,49 @@ jobs:
           pip install requests beautifulsoup4
 
       - name: Generate playlist
-        run: python radio_playlist.py
+        run: |
+          python radio_playlist.py
 
       - name: Save and push playlist
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add playlist.json
+          # Gem den nygenererede playliste midlertidigt
+          cp playlist.json /tmp/playlist.json
 
-          if git diff --cached --quiet; then
-            echo "Ingen ændringer i playlist.json"
-            exit 0
-          fi
-
-          git commit -m "Update radio playlist"
-
+          # Forsøg at gemme på GitHub
           for attempt in 1 2 3 4 5; do
             echo "Push forsøg $attempt"
 
+            # Hent seneste version fra GitHub
             git fetch origin main
 
-            git rebase -X theirs origin/main
+            # Synkroniser med GitHub
+            git reset --hard origin/main
 
+            # Gendan den nygenererede playliste
+            cp /tmp/playlist.json playlist.json
+
+            git add playlist.json
+
+            # Stop hvis der ikke er ændringer
+            if git diff --cached --quiet; then
+              echo "Playlisten er allerede opdateret"
+              exit 0
+            fi
+
+            git commit -m "Update radio playlist"
+
+            # Send ændringen til GitHub
             if git push origin HEAD:main; then
               echo "Playlisten er gemt på GitHub"
               exit 0
             fi
 
+            echo "Push fejlede - prøver igen"
             sleep 3
           done
 
-          echo "Kunne ikke pushe efter 5 forsøg"
+          echo "FEJL: Kunne ikke gemme playlisten efter 5 forsøg"
           exit 1
