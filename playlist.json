@@ -3,13 +3,31 @@
   "description": "Radio 100 og MyROCK – seneste 24 timer",
   "tracklist": [
     {
-      "title": ") Live Don't Let Me Get Me",
+      "title": ") Live Julehjertets Hemmelighed",
+      "artists": [
+        "Malte Ebert"
+      ]
+    },
+    {
+      "title": ") Live Who Will You Follow",
+      "artists": [
+        "Evanescence"
+      ]
+    },
+    {
+      "title": "Shove It Down",
+      "artists": [
+        "Blended Brew"
+      ]
+    },
+    {
+      "title": "Don't Let Me Get Me",
       "artists": [
         "P!nk"
       ]
     },
     {
-      "title": ") Live God Is On A Mission",
+      "title": "God Is On A Mission",
       "artists": [
         "The Boy That Got Away"
       ]
