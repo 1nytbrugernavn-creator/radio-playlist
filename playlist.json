@@ -3,777 +3,15 @@
   "description": "Radio 100 og MyROCK – seneste 24 timer",
   "tracklist": [
     {
-      "title": ") Live Black Or White",
+      "title": ") Live Riptide",
       "artists": [
-        "Michael Jackson"
+        "Vance Joy"
       ]
     },
     {
-      "title": ") Live Moneytalks",
+      "title": ") Live Lead The Blind",
       "artists": [
-        "Ac/dc"
-      ]
-    },
-    {
-      "title": "I Want To Believe",
-      "artists": [
-        "In This Moment ft. Dayseeker"
-      ]
-    },
-    {
-      "title": "Counting Stars",
-      "artists": [
-        "OneRepublic"
-      ]
-    },
-    {
-      "title": "Broken",
-      "artists": [
-        "Seether ft. Amy Lee"
-      ]
-    },
-    {
-      "title": "I'm Like A Bird",
-      "artists": [
-        "Nelly Furtado"
-      ]
-    },
-    {
-      "title": "Save Tonight",
-      "artists": [
-        "Eagle-Eye Cherry"
-      ]
-    },
-    {
-      "title": "Alive",
-      "artists": [
-        "Pearl Jam"
-      ]
-    },
-    {
-      "title": "Vil du noget?",
-      "artists": [
-        "Guldimund and Saveus"
-      ]
-    },
-    {
-      "title": "Villainous",
-      "artists": [
-        "Eva Under Fire ft. Maria Brink"
-      ]
-    },
-    {
-      "title": "It's Raining Men",
-      "artists": [
-        "Weather Girls"
-      ]
-    },
-    {
-      "title": "Burning Man",
-      "artists": [
-        "Franklin Zoo"
-      ]
-    },
-    {
-      "title": "I Surrender",
-      "artists": [
-        "Saybia"
-      ]
-    },
-    {
-      "title": "Dominate",
-      "artists": [
-        "Three Days Grace"
-      ]
-    },
-    {
-      "title": "Boston",
-      "artists": [
-        "Stella Lefty"
-      ]
-    },
-    {
-      "title": "Break Stuff",
-      "artists": [
-        "Limp Bizkit"
-      ]
-    },
-    {
-      "title": "Wild",
-      "artists": [
-        "H.e.r.o."
-      ]
-    },
-    {
-      "title": "Sweet Little Sister",
-      "artists": [
-        "Skid Row"
-      ]
-    },
-    {
-      "title": "Hey Brother",
-      "artists": [
-        "Avicii"
-      ]
-    },
-    {
-      "title": "Right Here Waiting",
-      "artists": [
-        "Richard Marx"
-      ]
-    },
-    {
-      "title": "Psychosocial",
-      "artists": [
-        "Slipknot"
-      ]
-    },
-    {
-      "title": "Life Is A Highway",
-      "artists": [
-        "Tom Cochrane"
-      ]
-    },
-    {
-      "title": "Monster You Made",
-      "artists": [
-        "Pop Evil"
-      ]
-    },
-    {
-      "title": "Sleepwalker",
-      "artists": [
-        "President"
-      ]
-    },
-    {
-      "title": "Feel",
-      "artists": [
-        "Robbie Williams"
-      ]
-    },
-    {
-      "title": "Sandheden",
-      "artists": [
-        "Rasmus Seebach and Artigeardit"
-      ]
-    },
-    {
-      "title": "Du Hast",
-      "artists": [
-        "Rammstein"
-      ]
-    },
-    {
-      "title": "Raise Your Glass",
-      "artists": [
-        "P!nk"
-      ]
-    },
-    {
-      "title": "Psycho",
-      "artists": [
-        "Puddle Of Mudd"
-      ]
-    },
-    {
-      "title": "Holding Out For A Hero",
-      "artists": [
-        "Bonnie Tyler"
-      ]
-    },
-    {
-      "title": "Ghost In The Machine",
-      "artists": [
-        "Artillery"
-      ]
-    },
-    {
-      "title": "Forfra Sårbar",
-      "artists": [
-        "Hugorm"
-      ]
-    },
-    {
-      "title": "Here and Now",
-      "artists": [
-        "Staind"
-      ]
-    },
-    {
-      "title": "Living On My Own",
-      "artists": [
-        "Freddie Mercury"
-      ]
-    },
-    {
-      "title": "Rattle The Cage",
-      "artists": [
-        "Nickelback ft. John 5"
-      ]
-    },
-    {
-      "title": "Left Outside Alone",
-      "artists": [
-        "Anastacia"
-      ]
-    },
-    {
-      "title": "Numb",
-      "artists": [
-        "Linkin Park"
-      ]
-    },
-    {
-      "title": "Human",
-      "artists": [
-        "Rag'n'Bone Man"
-      ]
-    },
-    {
-      "title": "Dead But Rising",
-      "artists": [
-        "Volbeat"
-      ]
-    },
-    {
-      "title": "The Rhythm Of The Night",
-      "artists": [
-        "Corona"
-      ]
-    },
-    {
-      "title": "Wildfire",
-      "artists": [
-        "Fortune Teller"
-      ]
-    },
-    {
-      "title": "Ham Med Guitaren",
-      "artists": [
-        "Christopher"
-      ]
-    },
-    {
-      "title": "Stone Cold Crazy",
-      "artists": [
-        "Metallica"
-      ]
-    },
-    {
-      "title": "Social Apocalypse",
-      "artists": [
-        "Bullet For My Valentine"
-      ]
-    },
-    {
-      "title": "Lose Yourself",
-      "artists": [
-        "eminem"
-      ]
-    },
-    {
-      "title": "Resolve",
-      "artists": [
-        "Foo Fighters"
-      ]
-    },
-    {
-      "title": "Fast Car",
-      "artists": [
-        "Tracy Chapman"
-      ]
-    },
-    {
-      "title": "En Som Dig",
-      "artists": [
-        "Rune Rask and Hampenberg ft. Blæst and Back To Back"
-      ]
-    },
-    {
-      "title": "Even If It Kills Me",
-      "artists": [
-        "Papa Roach"
-      ]
-    },
-    {
-      "title": "The Shoop Shoop Song",
-      "artists": [
-        "Cher"
-      ]
-    },
-    {
-      "title": "Trippin' On A Hole In A Paper Heart",
-      "artists": [
-        "Stone Temple Pilots"
-      ]
-    },
-    {
-      "title": "The Time Of My Life",
-      "artists": [
-        "Bill Medley and Jennifer Warnes"
-      ]
-    },
-    {
-      "title": "Hate Me",
-      "artists": [
-        "Beneath The Silence"
-      ]
-    },
-    {
-      "title": "I Don't Want To Miss A Thing",
-      "artists": [
-        "Aerosmith"
-      ]
-    },
-    {
-      "title": "Cut",
-      "artists": [
-        "Black Veil Brides ft. Lilith Czar"
-      ]
-    },
-    {
-      "title": "Dancing In The Moonlight",
-      "artists": [
-        "Toploader"
-      ]
-    },
-    {
-      "title": "Jump the Gun",
-      "artists": [
-        "Tim Christensen"
-      ]
-    },
-    {
-      "title": "Some Say",
-      "artists": [
-        "Nea"
-      ]
-    },
-    {
-      "title": "Living The Dream",
-      "artists": [
-        "Five Finger Death Punch"
-      ]
-    },
-    {
-      "title": "Paradise",
-      "artists": [
-        "Coldplay"
-      ]
-    },
-    {
-      "title": "Speaking In Tongues",
-      "artists": [
-        "Bruce Dickinson"
-      ]
-    },
-    {
-      "title": "Take On Me",
-      "artists": [
-        "A-Ha"
-      ]
-    },
-    {
-      "title": "Saw You Dancing",
-      "artists": [
-        "Jonah Blacksmith ft. Mekdes"
-      ]
-    },
-    {
-      "title": "Patience",
-      "artists": [
-        "Guns N' Roses"
-      ]
-    },
-    {
-      "title": "I Love You Always Forever",
-      "artists": [
-        "Donna Lewis"
-      ]
-    },
-    {
-      "title": "Awake",
-      "artists": [
-        "Godsmack"
-      ]
-    },
-    {
-      "title": "When You're Looking Like That",
-      "artists": [
-        "Westlife"
-      ]
-    },
-    {
-      "title": "Faith",
-      "artists": [
-        "Ghost"
-      ]
-    },
-    {
-      "title": "Demons",
-      "artists": [
-        "Imagine Dragons"
-      ]
-    },
-    {
-      "title": "Beautiful Love",
-      "artists": [
-        "Junkyard Drive"
-      ]
-    },
-    {
-      "title": "Zombie",
-      "artists": [
-        "The Cranberries"
-      ]
-    },
-    {
-      "title": "Nice To Meet You",
-      "artists": [
-        "Myles Smith"
-      ]
-    },
-    {
-      "title": "Youth Of A Nation",
-      "artists": [
-        "P.o.d."
-      ]
-    },
-    {
-      "title": "Drops Of Jupiter",
-      "artists": [
-        "Train"
-      ]
-    },
-    {
-      "title": "One by One",
-      "artists": [
-        "We Came As Romans"
-      ]
-    },
-    {
-      "title": "Kærligheden kalder",
-      "artists": [
-        "Sanne Salomonsen"
-      ]
-    },
-    {
-      "title": "Ready For The Takin'",
-      "artists": [
-        "Michael Catton"
-      ]
-    },
-    {
-      "title": "Babydoll",
-      "artists": [
-        "Jamie Miller"
-      ]
-    },
-    {
-      "title": "Don't Try To Stop Me",
-      "artists": [
-        "M.a.s.k."
-      ]
-    },
-    {
-      "title": "Don't Speak",
-      "artists": [
-        "No Doubt"
-      ]
-    },
-    {
-      "title": "You're Not There",
-      "artists": [
-        "Lukas Graham"
-      ]
-    },
-    {
-      "title": "Otherside",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ]
-    },
-    {
-      "title": "Sømand Af Verden",
-      "artists": [
-        "Dodo and The Dodos"
-      ]
-    },
-    {
-      "title": "Event Horizon",
-      "artists": [
-        "Defecto"
-      ]
-    },
-    {
-      "title": "Don't Look Back In Anger",
-      "artists": [
-        "Oasis"
-      ]
-    },
-    {
-      "title": "Holiday",
-      "artists": [
-        "Green Day"
-      ]
-    },
-    {
-      "title": "Hips Don't Lie",
-      "artists": [
-        "Shakira ft. Wyclef Jean"
-      ]
-    },
-    {
-      "title": "Virus",
-      "artists": [
-        "Beskidt"
-      ]
-    },
-    {
-      "title": "Stick Season",
-      "artists": [
-        "Noah Kahan"
-      ]
-    },
-    {
-      "title": "Sweet But Psycho",
-      "artists": [
-        "Ava Max"
-      ]
-    },
-    {
-      "title": "Smells Like Teen Spirit",
-      "artists": [
-        "Nirvana"
-      ]
-    },
-    {
-      "title": "What's Love Got To Do With It",
-      "artists": [
-        "Tina Turner"
-      ]
-    },
-    {
-      "title": "Sleepwalkers",
-      "artists": [
-        "Aphyxion"
-      ]
-    },
-    {
-      "title": "Wide Awake",
-      "artists": [
-        "Scarlet Pleasure ft. Sharma"
-      ]
-    },
-    {
-      "title": "Thunder Love",
-      "artists": [
-        "Crossbone Skully ft. Phil Collen"
-      ]
-    },
-    {
-      "title": "Drop Dead Beautiful",
-      "artists": [
-        "Six Was Nine"
-      ]
-    },
-    {
-      "title": "Chop Suey!",
-      "artists": [
-        "System Of A Down"
-      ]
-    },
-    {
-      "title": "In The Shadows",
-      "artists": [
-        "The Rasmus"
-      ]
-    },
-    {
-      "title": "Saving Face",
-      "artists": [
-        "Myles Kennedy"
-      ]
-    },
-    {
-      "title": "Jeg' i live",
-      "artists": [
-        "Burhan G"
-      ]
-    },
-    {
-      "title": "Animalistic",
-      "artists": [
-        "Plush"
-      ]
-    },
-    {
-      "title": "...Baby One More Time",
-      "artists": [
-        "Britney Spears"
-      ]
-    },
-    {
-      "title": "Girls, Girls, Girls",
-      "artists": [
-        "Motley Crue"
-      ]
-    },
-    {
-      "title": "Unhealthy",
-      "artists": [
-        "Anne-Marie ft. Shania Twain"
-      ]
-    },
-    {
-      "title": "Be Yourself",
-      "artists": [
-        "Audioslave"
-      ]
-    },
-    {
-      "title": "Supreme",
-      "artists": [
-        "Robbie Williams"
-      ]
-    },
-    {
-      "title": "I Will Break Your Heart",
-      "artists": [
-        "Danko Jones"
-      ]
-    },
-    {
-      "title": "Heaven Is A Place On Earth",
-      "artists": [
-        "Belinda Carlisle"
-      ]
-    },
-    {
-      "title": "Crestfallen",
-      "artists": [
-        "Imminence"
-      ]
-    },
-    {
-      "title": "Mr. Know It All",
-      "artists": [
-        "Teddy Swims"
-      ]
-    },
-    {
-      "title": "State Of Love And Trust",
-      "artists": [
-        "Pearl Jam"
-      ]
-    },
-    {
-      "title": "Sitting Down Here",
-      "artists": [
-        "Lene Marlin"
-      ]
-    },
-    {
-      "title": "Still Waiting",
-      "artists": [
-        "Sum 41"
-      ]
-    },
-    {
-      "title": "Ten Miles",
-      "artists": [
-        "Infernal"
-      ]
-    },
-    {
-      "title": "One Call Away",
-      "artists": [
-        "Charlie Puth"
-      ]
-    },
-    {
-      "title": "Darkness Always Wins",
-      "artists": [
-        "Halestorm"
-      ]
-    },
-    {
-      "title": "Down Under",
-      "artists": [
-        "Men At Work"
-      ]
-    },
-    {
-      "title": "Never Gonna Learn",
-      "artists": [
-        "Asking Alexandria"
-      ]
-    },
-    {
-      "title": "Joyride",
-      "artists": [
-        "Roxette"
-      ]
-    },
-    {
-      "title": "Enemy",
-      "artists": [
-        "FooN"
-      ]
-    },
-    {
-      "title": "The Reason",
-      "artists": [
-        "Hoobastank"
-      ]
-    },
-    {
-      "title": "Sound Of Madness",
-      "artists": [
-        "Shinedown"
-      ]
-    },
-    {
-      "title": "Portugal",
-      "artists": [
-        "Benjamin Hav"
-      ]
-    },
-    {
-      "title": "From Can To Can't",
-      "artists": [
-        "Corey Taylor and Dave Grohl"
-      ]
-    },
-    {
-      "title": "Are You With Me",
-      "artists": [
-        "Lost Frequencies"
-      ]
-    },
-    {
-      "title": "Window",
-      "artists": [
-        "Foo Fighters"
-      ]
-    },
-    {
-      "title": "Every Breath You Take",
-      "artists": [
-        "The Police"
-      ]
-    },
-    {
-      "title": "I Knew It, I Knew You",
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "The Unforgiven II",
-      "artists": [
-        "Metallica"
+        "H.E.R.O. ft. Philip Strand"
       ]
     },
     {
@@ -783,237 +21,21 @@
       ]
     },
     {
-      "title": "Machine",
-      "artists": [
-        "Architects"
-      ]
-    },
-    {
-      "title": "Igen & igen &",
-      "artists": [
-        "Nephew"
-      ]
-    },
-    {
-      "title": "Faint",
-      "artists": [
-        "Linkin Park"
-      ]
-    },
-    {
-      "title": "Blame It On Me",
-      "artists": [
-        "George Ezra"
-      ]
-    },
-    {
-      "title": "The One",
-      "artists": [
-        "The Boy That Got Away"
-      ]
-    },
-    {
-      "title": "Silverflame",
-      "artists": [
-        "Dizzy Mizz Lizzy"
-      ]
-    },
-    {
-      "title": "Plush",
-      "artists": [
-        "Stone Temple Pilots"
-      ]
-    },
-    {
-      "title": "Bad Habits",
-      "artists": [
-        "Ed Sheeran"
-      ]
-    },
-    {
-      "title": "Open Fire",
-      "artists": [
-        "The Darkness"
-      ]
-    },
-    {
-      "title": "How You Remind Me",
-      "artists": [
-        "Nickelback"
-      ]
-    },
-    {
-      "title": "Tell Me When You've Had Enough",
-      "artists": [
-        "Evanescence"
-      ]
-    },
-    {
-      "title": "Jonathan",
-      "artists": [
-        "Back to Back"
-      ]
-    },
-    {
-      "title": "Scare Yourself",
-      "artists": [
-        "D-A-D"
-      ]
-    },
-    {
-      "title": "Sprækker",
-      "artists": [
-        "Rasmus Seebach ft. SØN"
-      ]
-    },
-    {
-      "title": "I'll Be There For You",
-      "artists": [
-        "The Rembrandts"
-      ]
-    },
-    {
-      "title": "§1",
-      "artists": [
-        "Opeth ft. Ian Anderson"
-      ]
-    },
-    {
-      "title": "Africa",
-      "artists": [
-        "Toto"
-      ]
-    },
-    {
-      "title": "Ten Over Ten",
-      "artists": [
-        "Royal Blood"
-      ]
-    },
-    {
-      "title": "Aces High",
-      "artists": [
-        "Iron Maiden"
-      ]
-    },
-    {
-      "title": "Gotta Get Away From You",
-      "artists": [
-        "Thomas Helmig"
-      ]
-    },
-    {
-      "title": "Don't Let Me Get Me",
-      "artists": [
-        "P!nk"
-      ]
-    },
-    {
-      "title": "Behind Blue Eyes",
-      "artists": [
-        "Limp Bizkit"
-      ]
-    },
-    {
-      "title": "Belong Together",
-      "artists": [
-        "Mark Ambor"
-      ]
-    },
-    {
-      "title": "Solara",
-      "artists": [
-        "The Smashing Pumpkins"
-      ]
-    },
-    {
-      "title": "Novembervej",
-      "artists": [
-        "Nik and Jay"
-      ]
-    },
-    {
-      "title": "Cryogen",
-      "artists": [
-        "Muse"
-      ]
-    },
-    {
-      "title": "Maneater",
-      "artists": [
-        "Hall and Oates"
-      ]
-    },
-    {
-      "title": "21st Century",
-      "artists": [
-        "Bad Religion"
-      ]
-    },
-    {
-      "title": "Nirvana",
-      "artists": [
-        "Uro"
-      ]
-    },
-    {
-      "title": "Tell Me Baby",
+      "title": "The Zephyr Song",
       "artists": [
         "Red Hot Chili Peppers"
       ]
     },
     {
-      "title": "I Do It For You",
+      "title": "Wide Awake",
       "artists": [
-        "Bryan Adams"
+        "Scarlet Pleasure ft. Sharma"
       ]
     },
     {
-      "title": "Satanized",
+      "title": "Fix Ur Face",
       "artists": [
-        "Ghost"
-      ]
-    },
-    {
-      "title": "Just Dance",
-      "artists": [
-        "Lady Gaga ft. Colby O' Donis"
-      ]
-    },
-    {
-      "title": "Under The Radar",
-      "artists": [
-        "Skyline"
-      ]
-    },
-    {
-      "title": "Drive By",
-      "artists": [
-        "Train"
-      ]
-    },
-    {
-      "title": "Only Human",
-      "artists": [
-        "Autumn Kings"
-      ]
-    },
-    {
-      "title": "The One And Only",
-      "artists": [
-        "Chesney Hawkes"
-      ]
-    },
-    {
-      "title": "Solhverv",
-      "artists": [
-        "Lord Siva"
-      ]
-    },
-    {
-      "title": "Nemo",
-      "artists": [
-        "Nightwish"
+        "mgk ft. Fred Durst"
       ]
     },
     {
@@ -1023,957 +45,15 @@
       ]
     },
     {
-      "title": "A Warrior's Call",
-      "artists": [
-        "Volbeat"
-      ]
-    },
-    {
-      "title": "If I Could Turn Back Time",
-      "artists": [
-        "Cher"
-      ]
-    },
-    {
-      "title": "Last Breath",
-      "artists": [
-        "Nevertel"
-      ]
-    },
-    {
-      "title": "Choosin' Texas",
-      "artists": [
-        "Ella Langley"
-      ]
-    },
-    {
-      "title": "No Place To Hide",
-      "artists": [
-        "Korn"
-      ]
-    },
-    {
-      "title": "Would I Lie To You",
-      "artists": [
-        "Charles and Eddie"
-      ]
-    },
-    {
-      "title": "About You",
-      "artists": [
-        "The Pretty Reckless"
-      ]
-    },
-    {
-      "title": "Riptide",
-      "artists": [
-        "Vance Joy"
-      ]
-    },
-    {
-      "title": "Burn It To The Ground",
-      "artists": [
-        "Nickelback"
-      ]
-    },
-    {
-      "title": "Ordinary",
-      "artists": [
-        "Junkyard Drive"
-      ]
-    },
-    {
       "title": "Midt om natten",
       "artists": [
         "Kim Larsen"
       ]
     },
     {
-      "title": "Kiss From A Rose",
+      "title": "Comin' Around",
       "artists": [
-        "Seal"
-      ]
-    },
-    {
-      "title": "Glory",
-      "artists": [
-        "Dizzy Mizz Lizzy"
-      ]
-    },
-    {
-      "title": "Paid My Dues",
-      "artists": [
-        "Anastacia"
-      ]
-    },
-    {
-      "title": "Aggressive",
-      "artists": [
-        "Beartooth"
-      ]
-    },
-    {
-      "title": "I Had Some Help",
-      "artists": [
-        "Post Malone ft. Morgan Wallen"
-      ]
-    },
-    {
-      "title": "Giving In",
-      "artists": [
-        "Sleep Theory"
-      ]
-    },
-    {
-      "title": "Hello",
-      "artists": [
-        "Adele"
-      ]
-    },
-    {
-      "title": "Cold Hard Bitch",
-      "artists": [
-        "Jet"
-      ]
-    },
-    {
-      "title": "You're My Heart, You're My Soul",
-      "artists": [
-        "Modern Talking"
-      ]
-    },
-    {
-      "title": "Truth",
-      "artists": [
-        "Godsmack"
-      ]
-    },
-    {
-      "title": "Before You Go",
-      "artists": [
-        "Lukas Graham"
-      ]
-    },
-    {
-      "title": "Ghosts",
-      "artists": [
-        "Staind"
-      ]
-    },
-    {
-      "title": "Wind Of Change",
-      "artists": [
-        "Scorpions"
-      ]
-    },
-    {
-      "title": "Rock The Night",
-      "artists": [
-        "Europe"
-      ]
-    },
-    {
-      "title": "Caught In The Middle",
-      "artists": [
-        "A1"
-      ]
-    },
-    {
-      "title": "Blinding Lights",
-      "artists": [
-        "The Weeknd"
-      ]
-    },
-    {
-      "title": "Wake Me Up When September Ends",
-      "artists": [
-        "Green Day"
-      ]
-    },
-    {
-      "title": "Tubthumbing",
-      "artists": [
-        "Chumbawumba"
-      ]
-    },
-    {
-      "title": "Beginning Of The End",
-      "artists": [
-        "Kane Roberts ft. Alice Cooper, Alissa White-Gluz and Ayoama Hideki"
-      ]
-    },
-    {
-      "title": "Ordinary",
-      "artists": [
-        "Alex Warren"
-      ]
-    },
-    {
-      "title": "R.i.p.",
-      "artists": [
-        "Motionless In White ft. Skylar Grey"
-      ]
-    },
-    {
-      "title": "Bye Bye Bye",
-      "artists": [
-        "*nsync"
-      ]
-    },
-    {
-      "title": "Radio Ga Ga",
-      "artists": [
-        "Queen"
-      ]
-    },
-    {
-      "title": "Don't Tread On Me",
-      "artists": [
-        "Metallica"
-      ]
-    },
-    {
-      "title": "Flue i et spind",
-      "artists": [
-        "Aphaca"
-      ]
-    },
-    {
-      "title": "Lifestyles Of The Rich & Famous",
-      "artists": [
-        "Good Charlotte"
-      ]
-    },
-    {
-      "title": "Gangsta's Paradise",
-      "artists": [
-        "Coolio ft. L.v."
-      ]
-    },
-    {
-      "title": "King Of The Sun",
-      "artists": [
-        "BAEST ft. Jesper Binzer"
-      ]
-    },
-    {
-      "title": "The Fate Of Ophelia",
-      "artists": [
-        "Taylor Swift"
-      ]
-    },
-    {
-      "title": "Silent Divide",
-      "artists": [
-        "Alter Bridge"
-      ]
-    },
-    {
-      "title": "The Man Who Can't Be Moved",
-      "artists": [
-        "The Script"
-      ]
-    },
-    {
-      "title": "Chasing Ghosts",
-      "artists": [
-        "Love Adrenaline"
-      ]
-    },
-    {
-      "title": "One Of Us",
-      "artists": [
-        "Joan Osbourne"
-      ]
-    },
-    {
-      "title": "The Violence",
-      "artists": [
-        "rise against"
-      ]
-    },
-    {
-      "title": "Buried In Bloom",
-      "artists": [
-        "H.e.r.o."
-      ]
-    },
-    {
-      "title": "Lille store verden",
-      "artists": [
-        "Rasmus Seebach"
-      ]
-    },
-    {
-      "title": "Budapest",
-      "artists": [
-        "George Ezra"
-      ]
-    },
-    {
-      "title": "Wings Of A Butterfly",
-      "artists": [
-        "Him"
-      ]
-    },
-    {
-      "title": "It Must Have Been Love",
-      "artists": [
-        "Roxette"
-      ]
-    },
-    {
-      "title": "I Will Not Break",
-      "artists": [
-        "Disturbed"
-      ]
-    },
-    {
-      "title": "You Know You're Right",
-      "artists": [
-        "Nirvana"
-      ]
-    },
-    {
-      "title": "Nevermore",
-      "artists": [
-        "Siamese"
-      ]
-    },
-    {
-      "title": "I'm So Excited",
-      "artists": [
-        "Pointer Sisters"
-      ]
-    },
-    {
-      "title": "Lifeline",
-      "artists": [
-        "Bad Wolves"
-      ]
-    },
-    {
-      "title": "I'm Alive",
-      "artists": [
-        "Celine Dion"
-      ]
-    },
-    {
-      "title": "You've Got Another Thing Comin'",
-      "artists": [
-        "Judas Priest"
-      ]
-    },
-    {
-      "title": "Thinking Out Loud",
-      "artists": [
-        "Ed Sheeran"
-      ]
-    },
-    {
-      "title": "City Light",
-      "artists": [
-        "Superloader"
-      ]
-    },
-    {
-      "title": "Kongespil",
-      "artists": [
-        "Hjalmer"
-      ]
-    },
-    {
-      "title": "Cold",
-      "artists": [
-        "Dead Poet Society"
-      ]
-    },
-    {
-      "title": "Under Din Sne",
-      "artists": [
-        "The Minds Of 99"
-      ]
-    },
-    {
-      "title": "Milan Allé",
-      "artists": [
-        "Magtens Korridorer"
-      ]
-    },
-    {
-      "title": "Big Yellow Taxi",
-      "artists": [
-        "Counting Crows ft. Vanessa Carlton"
-      ]
-    },
-    {
-      "title": "Everlong",
-      "artists": [
-        "Foo Fighters"
-      ]
-    },
-    {
-      "title": "Nails In The Coffin",
-      "artists": [
-        "Five Finger Death Punch"
-      ]
-    },
-    {
-      "title": "Photograph",
-      "artists": [
-        "Nickelback"
-      ]
-    },
-    {
-      "title": "Jeg vil la' lyset brænde",
-      "artists": [
-        "Ray Dee Ohh"
-      ]
-    },
-    {
-      "title": "Civil War",
-      "artists": [
-        "Guns N' Roses"
-      ]
-    },
-    {
-      "title": "Ban All the Music",
-      "artists": [
-        "Nothing But Thieves"
-      ]
-    },
-    {
-      "title": "I en stjerneregn af sne",
-      "artists": [
-        "Mads Langer"
-      ]
-    },
-    {
-      "title": "Cheap Thrills",
-      "artists": [
-        "Sia ft. Sean Paul"
-      ]
-    },
-    {
-      "title": "My Generation",
-      "artists": [
-        "Limp Bizkit"
-      ]
-    },
-    {
-      "title": "To Be With You",
-      "artists": [
-        "Mr. Big"
-      ]
-    },
-    {
-      "title": "Thunderstruck",
-      "artists": [
-        "Ac/dc"
-      ]
-    },
-    {
-      "title": "Look Out For Me",
-      "artists": [
-        "Turnstile"
-      ]
-    },
-    {
-      "title": "Got My Mind Set On You",
-      "artists": [
-        "George Harrison"
-      ]
-    },
-    {
-      "title": "The Second You Sleep",
-      "artists": [
-        "Saybia"
-      ]
-    },
-    {
-      "title": "Know Your Enemy",
-      "artists": [
-        "Green Day"
-      ]
-    },
-    {
-      "title": "God Is On A Mission",
-      "artists": [
-        "The Boy That Got Away"
-      ]
-    },
-    {
-      "title": "Sign Of The Times",
-      "artists": [
-        "Harry Styles"
-      ]
-    },
-    {
-      "title": "American Dreams",
-      "artists": [
-        "Papa Roach"
-      ]
-    },
-    {
-      "title": "Do They Know It's Christmas?",
-      "artists": [
-        "Band Aid"
-      ]
-    },
-    {
-      "title": "Austin",
-      "artists": [
-        "Dasha"
-      ]
-    },
-    {
-      "title": "It's My Life",
-      "artists": [
-        "Bon Jovi"
-      ]
-    },
-    {
-      "title": "Breathless",
-      "artists": [
-        "The Corrs"
-      ]
-    },
-    {
-      "title": "Fever Dream",
-      "artists": [
-        "Alex Warren"
-      ]
-    },
-    {
-      "title": "For You",
-      "artists": [
-        "The devil wears Prada"
-      ]
-    },
-    {
-      "title": "Walls Come Down",
-      "artists": [
-        "Seether"
-      ]
-    },
-    {
-      "title": "What Is Love",
-      "artists": [
-        "Haddaway"
-      ]
-    },
-    {
-      "title": "The Thing That Should Not Be",
-      "artists": [
-        "Metallica"
-      ]
-    },
-    {
-      "title": "Jul PÅ Vesterbro",
-      "artists": [
-        "Anders Matthesen"
-      ]
-    },
-    {
-      "title": "Running Free",
-      "artists": [
-        "Stone Sour"
-      ]
-    },
-    {
-      "title": "Stay With Me",
-      "artists": [
-        "Sam Smith"
-      ]
-    },
-    {
-      "title": "I Want It That Way",
-      "artists": [
-        "Backstreet Boys"
-      ]
-    },
-    {
-      "title": "Before You Know It",
-      "artists": [
-        "Kygo ft. Ava Max"
-      ]
-    },
-    {
-      "title": "The Diary Of Jane",
-      "artists": [
-        "Breaking Benjamin"
-      ]
-    },
-    {
-      "title": "Waterline",
-      "artists": [
-        "Dizzy Mizz Lizzy"
-      ]
-    },
-    {
-      "title": "World {vs} Peace",
-      "artists": [
-        "Point North"
-      ]
-    },
-    {
-      "title": "Behind These Hazel Eyes",
-      "artists": [
-        "Kelly Clarkson"
-      ]
-    },
-    {
-      "title": "Time Is Never Wasted",
-      "artists": [
-        "Thundermother"
-      ]
-    },
-    {
-      "title": "Uncover",
-      "artists": [
-        "Zara Larsson"
-      ]
-    },
-    {
-      "title": "Reconstrucdead",
-      "artists": [
-        "D-A-D"
-      ]
-    },
-    {
-      "title": "Let Love Be Love",
-      "artists": [
-        "Juice, S.O.A.P., Christina and Remee"
-      ]
-    },
-    {
-      "title": "Cold Heart",
-      "artists": [
-        "Elton John and Dua Lipa"
-      ]
-    },
-    {
-      "title": "Cross Off",
-      "artists": [
-        "MARK MORTON ft. Chester Bennington"
-      ]
-    },
-    {
-      "title": "Bring Me To Life",
-      "artists": [
-        "Evanescence"
-      ]
-    },
-    {
-      "title": "How Do I Say Goodbye",
-      "artists": [
-        "Dean Lewis"
-      ]
-    },
-    {
-      "title": "Up All Night",
-      "artists": [
-        "Hinder"
-      ]
-    },
-    {
-      "title": "Under The Bridge",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ]
-    },
-    {
-      "title": "The Zephyr Song",
-      "artists": [
-        "Red Hot Chili Peppers"
-      ]
-    },
-    {
-      "title": "Beautiful Again",
-      "artists": [
-        "Beartooth"
-      ]
-    },
-    {
-      "title": "Der' Noget I December",
-      "artists": [
-        "Rasmus Seebach"
-      ]
-    },
-    {
-      "title": "The Hunted",
-      "artists": [
-        "Saint Asonia ft. Sully Erna"
-      ]
-    },
-    {
-      "title": "Wake Me Up",
-      "artists": [
-        "Avicii ft. Aloe Blacc"
-      ]
-    },
-    {
-      "title": "Crazy",
-      "artists": [
-        "Britney Spears"
-      ]
-    },
-    {
-      "title": "You Know My Name",
-      "artists": [
-        "Chris Cornell"
-      ]
-    },
-    {
-      "title": "Rhythm Is A Cancer",
-      "artists": [
-        "Halcyon Hope"
-      ]
-    },
-    {
-      "title": "Dancing In The Dark",
-      "artists": [
-        "Bruce Springsteen"
-      ]
-    },
-    {
-      "title": "All My Life",
-      "artists": [
-        "Foo Fighters"
-      ]
-    },
-    {
-      "title": "Rockstar",
-      "artists": [
-        "Nickelback"
-      ]
-    },
-    {
-      "title": "Flying Blind",
-      "artists": [
-        "Slash ft. Myles Kennedy and The Conspirators"
-      ]
-    },
-    {
-      "title": "Someone Like You",
-      "artists": [
-        "Adele"
-      ]
-    },
-    {
-      "title": "Fuck The World",
-      "artists": [
-        "Badflower"
-      ]
-    },
-    {
-      "title": "Santa Tell Me",
-      "artists": [
-        "Ariana Grande"
-      ]
-    },
-    {
-      "title": "Rainbow In The Dark",
-      "artists": [
-        "Dio"
-      ]
-    },
-    {
-      "title": "Clocks",
-      "artists": [
-        "Coldplay"
-      ]
-    },
-    {
-      "title": "Bananas",
-      "artists": [
-        "Siamese"
-      ]
-    },
-    {
-      "title": "Black Stars",
-      "artists": [
-        "The Smashing Pumpkins"
-      ]
-    },
-    {
-      "title": "Cartoon Heroes",
-      "artists": [
-        "Aqua"
-      ]
-    },
-    {
-      "title": "Man in the Box",
-      "artists": [
-        "Alice In Chains"
-      ]
-    },
-    {
-      "title": "Losing My Religion",
-      "artists": [
-        "R.E.M"
-      ]
-    },
-    {
-      "title": "Kiss Of The Phantom",
-      "artists": [
-        "Silver Phantom"
-      ]
-    },
-    {
-      "title": "Den Store Julefortælling",
-      "artists": [
-        "Sofie1998"
-      ]
-    },
-    {
-      "title": "All The Small Things",
-      "artists": [
-        "Blink-182"
-      ]
-    },
-    {
-      "title": "Need You Now",
-      "artists": [
-        "Lady A"
-      ]
-    },
-    {
-      "title": "Feed The Machine",
-      "artists": [
-        "Nickelback"
-      ]
-    },
-    {
-      "title": "Let Your Fingers Do the Walking",
-      "artists": [
-        "Sort Sol"
-      ]
-    },
-    {
-      "title": "Emerald Eyes",
-      "artists": [
-        "Alex Warren"
-      ]
-    },
-    {
-      "title": "Undisclosed Desires",
-      "artists": [
-        "Muse"
-      ]
-    },
-    {
-      "title": "Died In Your Arms",
-      "artists": [
-        "Cutting Crew"
-      ]
-    },
-    {
-      "title": "Sabotage",
-      "artists": [
-        "Beastie Boys"
-      ]
-    },
-    {
-      "title": "Kommer igen",
-      "artists": [
-        "Nik and Jay"
-      ]
-    },
-    {
-      "title": "All For You",
-      "artists": [
-        "Atreyu"
-      ]
-    },
-    {
-      "title": "Just Give Me a Reason",
-      "artists": [
-        "P!nk ft. Nate Ruess"
-      ]
-    },
-    {
-      "title": "No One Knows",
-      "artists": [
-        "Queens Of The Stone Age"
-      ]
-    },
-    {
-      "title": "Last Christmas",
-      "artists": [
-        "Wham!"
-      ]
-    },
-    {
-      "title": "Kogeplade",
-      "artists": [
-        "Katinka"
-      ]
-    },
-    {
-      "title": "Letter To Myself",
-      "artists": [
-        "Cyhra"
-      ]
-    },
-    {
-      "title": "Thank You",
-      "artists": [
-        "Dido"
-      ]
-    },
-    {
-      "title": "Bite My Tongue",
-      "artists": [
-        "The Warning"
-      ]
-    },
-    {
-      "title": "Stor Mand",
-      "artists": [
-        "Tobias Rahim ft. Andreas Odbjerg"
-      ]
-    },
-    {
-      "title": "Holy Water",
-      "artists": [
-        "The Funeral Portrait"
-      ]
-    },
-    {
-      "title": "Fighter",
-      "artists": [
-        "Christina Aguilera"
-      ]
-    },
-    {
-      "title": "In Too Deep",
-      "artists": [
-        "Sum 41"
-      ]
-    },
-    {
-      "title": "Ordinary World",
-      "artists": [
-        "Duran Duran"
-      ]
-    },
-    {
-      "title": "Stormwatcher",
-      "artists": [
-        "Tony Iommi ft. Jorn"
-      ]
-    },
-    {
-      "title": "All I Want For Christmas Is You",
-      "artists": [
-        "Mariah Carey"
-      ]
-    },
-    {
-      "title": "Time Bomb",
-      "artists": [
-        "Saliva ft. Peyton Parrish"
+        "Shades and Peters"
       ]
     },
     {
@@ -1983,31 +63,31 @@
       ]
     },
     {
-      "title": "Girl Nation",
+      "title": "Speaking In Tongues",
       "artists": [
-        "D-A-D"
+        "Bruce Dickinson"
       ]
     },
     {
-      "title": "Fading Like A Flower",
+      "title": "Silverflame",
       "artists": [
-        "Roxette"
+        "Dizzy Mizz Lizzy"
       ]
     },
     {
-      "title": "Hypocrisy",
+      "title": "Real World",
       "artists": [
-        "Nordic Union"
+        "Queensrÿche"
       ]
     },
     {
-      "title": "I'm Still Standing",
+      "title": "Bad Habits",
       "artists": [
-        "Elton John"
+        "Ed Sheeran"
       ]
     },
     {
-      "title": "Boulevard Of Broken Dreams",
+      "title": "Holiday",
       "artists": [
         "Green Day"
       ]
@@ -2019,99 +99,45 @@
       ]
     },
     {
-      "title": "Lithium",
+      "title": "Bimbo Boost",
       "artists": [
-        "Nirvana"
+        "Thundermother"
       ]
     },
     {
-      "title": "Take Me To Church",
+      "title": "Uncover",
       "artists": [
-        "Hozier"
+        "Zara Larsson"
       ]
     },
     {
-      "title": "Princess",
+      "title": "The River",
       "artists": [
-        "802"
+        "The Boy That Got Away"
       ]
     },
     {
-      "title": "Finally It's Christmas Again",
+      "title": "Maniac",
       "artists": [
-        "YouKnowWho"
+        "Michael Sembello"
       ]
     },
     {
-      "title": "Whiskey In The Jar",
+      "title": "Captain Goat",
       "artists": [
-        "Metallica"
+        "Avatar"
       ]
     },
     {
-      "title": "Whataya Want From Me",
+      "title": "Sprækker",
       "artists": [
-        "Adam Lambert"
+        "Rasmus Seebach ft. SØN"
       ]
     },
     {
-      "title": "Loud",
+      "title": "All About The Money",
       "artists": [
-        "Motionless In White"
-      ]
-    },
-    {
-      "title": "Back For Good",
-      "artists": [
-        "Take That"
-      ]
-    },
-    {
-      "title": "Midnight At McGuffy's",
-      "artists": [
-        "Dance Gavin Dance"
-      ]
-    },
-    {
-      "title": "Live Is Life",
-      "artists": [
-        "Opus"
-      ]
-    },
-    {
-      "title": "Original Pranksters",
-      "artists": [
-        "The Offspring"
-      ]
-    },
-    {
-      "title": "Drømmer Jeg?",
-      "artists": [
-        "Johnny Deluxe ft. Anna Nordell"
-      ]
-    },
-    {
-      "title": "Cool Kids",
-      "artists": [
-        "Echosmith"
-      ]
-    },
-    {
-      "title": "California Rain",
-      "artists": [
-        "Dizzy Mizz Lizzy"
-      ]
-    },
-    {
-      "title": "Jul i Angora",
-      "artists": [
-        "Drengene fra Angora"
-      ]
-    },
-    {
-      "title": "Hungry Eyes",
-      "artists": [
-        "Eric Carmen"
+        "Meja"
       ]
     },
     {
@@ -2121,51 +147,225 @@
       ]
     },
     {
-      "title": "Inner Smile",
+      "title": "Drive By",
       "artists": [
-        "Texas"
+        "Train"
       ]
     },
     {
-      "title": "Scales Are Falling",
+      "title": "Amaranth",
       "artists": [
-        "Alter Bridge"
+        "Nightwish"
       ]
     },
     {
-      "title": "Børn af natten",
+      "title": "You Give Love A Bad Name",
       "artists": [
-        "Panamah"
+        "Bon Jovi"
       ]
     },
     {
-      "title": "Save Me",
+      "title": "How Will I Know",
       "artists": [
-        "Shinedown"
+        "Whitney Houston"
       ]
     },
     {
-      "title": "Ironic",
+      "title": "Love Is All Around",
       "artists": [
-        "Alanis Morissette"
+        "Wet Wet Wet"
       ]
     },
     {
-      "title": "Cozy Little Christmas",
+      "title": "World on Fire",
       "artists": [
-        "Katy Perry"
+        "Slash ft. Myles Kennedy and The Conspirators"
       ]
     },
     {
-      "title": "Cannonball",
+      "title": "Stronger",
       "artists": [
-        "Damien Rice"
+        "Britney Spears"
       ]
     },
     {
-      "title": "Gimme All Your Lovin'",
+      "title": "Ten Over Ten",
       "artists": [
-        "ZZ Top"
+        "Royal Blood"
+      ]
+    },
+    {
+      "title": "I Had Some Help",
+      "artists": [
+        "Post Malone ft. Morgan Wallen"
+      ]
+    },
+    {
+      "title": "Ashlight",
+      "artists": [
+        "Cyhra"
+      ]
+    },
+    {
+      "title": "Blinding Lights",
+      "artists": [
+        "The Weeknd"
+      ]
+    },
+    {
+      "title": "Pretty Fly",
+      "artists": [
+        "The Offspring"
+      ]
+    },
+    {
+      "title": "The Way You Make Me Feel",
+      "artists": [
+        "Michael Jackson"
+      ]
+    },
+    {
+      "title": "Event Horizon",
+      "artists": [
+        "Defecto"
+      ]
+    },
+    {
+      "title": "Before You Know It",
+      "artists": [
+        "Kygo ft. Ava Max"
+      ]
+    },
+    {
+      "title": "The One And Only",
+      "artists": [
+        "Chesney Hawkes"
+      ]
+    },
+    {
+      "title": "Rotator",
+      "artists": [
+        "Dizzy Mizz Lizzy"
+      ]
+    },
+    {
+      "title": "The Day After Tomorrow",
+      "artists": [
+        "Saybia"
+      ]
+    },
+    {
+      "title": "Static",
+      "artists": [
+        "Love Adrenaline"
+      ]
+    },
+    {
+      "title": "Need You Now",
+      "artists": [
+        "Lady A"
+      ]
+    },
+    {
+      "title": "Beautiful Love",
+      "artists": [
+        "Junkyard Drive"
+      ]
+    },
+    {
+      "title": "One More Shot At Glory",
+      "artists": [
+        "KK's Priest"
+      ]
+    },
+    {
+      "title": "One Of Us",
+      "artists": [
+        "Joan Osbourne"
+      ]
+    },
+    {
+      "title": "Ordinary",
+      "artists": [
+        "Alex Warren"
+      ]
+    },
+    {
+      "title": "Seven Nation Army",
+      "artists": [
+        "The White Stripes"
+      ]
+    },
+    {
+      "title": "Clocks",
+      "artists": [
+        "Coldplay"
+      ]
+    },
+    {
+      "title": "The Spell",
+      "artists": [
+        "Mammoth"
+      ]
+    },
+    {
+      "title": "You're My Heart, You're My Soul",
+      "artists": [
+        "Modern Talking"
+      ]
+    },
+    {
+      "title": "Burn Me Out",
+      "artists": [
+        "Fozzy"
+      ]
+    },
+    {
+      "title": "Flue i et spind",
+      "artists": [
+        "Aphaca"
+      ]
+    },
+    {
+      "title": "Don't Try To Stop Me",
+      "artists": [
+        "M.a.s.k."
+      ]
+    },
+    {
+      "title": "Let Your Fingers Do the Walking",
+      "artists": [
+        "Sort Sol"
+      ]
+    },
+    {
+      "title": "Jeremy",
+      "artists": [
+        "Pearl Jam"
+      ]
+    },
+    {
+      "title": "Wake Me Up",
+      "artists": [
+        "Avicii ft. Aloe Blacc"
+      ]
+    },
+    {
+      "title": "The Hand That Feeds",
+      "artists": [
+        "Nine Inch Nails"
+      ]
+    },
+    {
+      "title": "Break My Stride",
+      "artists": [
+        "Matthew Wilder"
+      ]
+    },
+    {
+      "title": "Thunder Love",
+      "artists": [
+        "Crossbone Skully ft. Phil Collen"
       ]
     },
     {
@@ -2175,105 +375,99 @@
       ]
     },
     {
-      "title": "Bag duggede ruder",
+      "title": "Battle Born",
       "artists": [
-        "TV-2"
+        "Five Finger Death Punch"
       ]
     },
     {
-      "title": "Constant Motion",
+      "title": "Kill Me Fast",
       "artists": [
-        "Dream Theater"
+        "Three Days Grace"
       ]
     },
     {
-      "title": "Lille Hus I Jylland",
+      "title": "Austin",
       "artists": [
-        "Albert Heath ft. Dahlin"
+        "Dasha"
       ]
     },
     {
-      "title": "Rusty Cage",
+      "title": "No One Knows",
       "artists": [
-        "Soundgarden"
+        "Queens Of The Stone Age"
       ]
     },
     {
-      "title": "So What",
+      "title": "Cool Kids",
       "artists": [
-        "P!nk"
+        "Echosmith"
       ]
     },
     {
-      "title": "En Af Dig",
+      "title": "Enemy",
       "artists": [
-        "Pil"
+        "FooN"
       ]
     },
     {
-      "title": "Girls Just Want To Have Fun",
+      "title": "Heaven",
       "artists": [
-        "Cyndi Lauper"
+        "Bryan Adams"
       ]
     },
     {
-      "title": "Song 2",
+      "title": "Nirvana",
       "artists": [
-        "Blur"
+        "Uro"
       ]
     },
     {
-      "title": "I Am The Fire",
+      "title": "30/30/150",
       "artists": [
-        "Halestorm"
+        "Stone Sour"
       ]
     },
     {
-      "title": "Without Me",
-      "artists": [
-        "eminem"
-      ]
-    },
-    {
-      "title": "Pompeii",
-      "artists": [
-        "Bastille"
-      ]
-    },
-    {
-      "title": "Alive",
-      "artists": [
-        "P.o.d."
-      ]
-    },
-    {
-      "title": "Truly Madly Deeply",
+      "title": "The Animal Song",
       "artists": [
         "Savage Garden"
       ]
     },
     {
-      "title": "Unskinny Bop",
+      "title": "Wasted Years",
       "artists": [
-        "Poison"
+        "Iron Maiden"
       ]
     },
     {
-      "title": "My Only Wish",
+      "title": "Rockstar",
       "artists": [
-        "Britney Spears"
+        "Nickelback"
       ]
     },
     {
-      "title": "The Cost of Giving Up",
+      "title": "Ways to Get High",
       "artists": [
-        "Poppy"
+        "Pop Evil"
       ]
     },
     {
-      "title": "The Pot",
+      "title": "Animalistic",
       "artists": [
-        "Tool"
+        "Plush"
+      ]
+    },
+    {
+      "title": "What About Us",
+      "artists": [
+        "P!nk"
+      ]
+    },
+    {
+      "title": "More Than Machines",
+      "artists": [
+        "Bush"
       ]
     },
     {
@@ -2283,195 +477,111 @@
       ]
     },
     {
-      "title": "Perfect",
+      "title": "I morgen Er Der Også En Dag",
       "artists": [
-        "Ed Sheeran"
+        "Andreas Odbjerg"
       ]
     },
     {
-      "title": "Where The Flowers Never Grow",
+      "title": "Turn The Page",
       "artists": [
-        "The devil wears Prada"
+        "Metallica"
       ]
     },
     {
-      "title": "The Final Countdown",
-      "artists": [
-        "Europe"
-      ]
-    },
-    {
-      "title": "Check My Brain",
-      "artists": [
-        "Alice In Chains"
-      ]
-    },
-    {
-      "title": "Back to the 80's",
+      "title": "Around the World",
       "artists": [
         "Aqua"
       ]
     },
     {
-      "title": "Jul Det Cool",
+      "title": "Crestfallen",
       "artists": [
-        "MC Einar"
+        "Imminence"
       ]
     },
     {
-      "title": "Call Me Little Sunshine",
+      "title": "Radio Ga Ga",
       "artists": [
-        "Ghost"
+        "Queen"
       ]
     },
     {
-      "title": "Billie Jean",
+      "title": "En Som Dig",
       "artists": [
-        "Michael Jackson"
+        "Rune Rask and Hampenberg ft. Blæst and Back To Back"
       ]
     },
     {
-      "title": "Rocket",
+      "title": "Man in the Box",
       "artists": [
-        "Def Leppard"
+        "Alice In Chains"
       ]
     },
     {
-      "title": "It's Raining Men",
+      "title": "Pale Moonlight",
       "artists": [
-        "Geri Halliwell"
+        "Dayseeker"
       ]
     },
     {
-      "title": "What A Life",
+      "title": "Would I Lie To You",
       "artists": [
-        "Scarlet Pleasure"
+        "Charles and Eddie"
       ]
     },
     {
-      "title": "Breakfast At Tiffany's",
+      "title": "Too Bad",
       "artists": [
-        "Deep Blue Something"
+        "Nickelback"
       ]
     },
     {
-      "title": "Dani California",
+      "title": "Livin' On A Prayer",
       "artists": [
-        "Red Hot Chili Peppers"
+        "Bon Jovi"
       ]
     },
     {
-      "title": "Merry Christmas Everyone",
+      "title": "House Of Glass",
       "artists": [
-        "Shakin' Stevens"
+        "Afterlove"
       ]
     },
     {
-      "title": "Rape Me",
+      "title": "When You Say Nothing At All",
       "artists": [
-        "Nirvana"
+        "Ronan Keating"
       ]
     },
     {
-      "title": "Because Of You",
+      "title": "Uncomfortable",
       "artists": [
-        "Kelly Clarkson"
+        "Halestorm"
       ]
     },
     {
-      "title": "Matriarch",
+      "title": "The Man Who Can't Be Moved",
       "artists": [
-        "Daze of June"
+        "The Script"
       ]
     },
     {
-      "title": "All Star",
+      "title": "Tell Me When You've Had Enough",
       "artists": [
-        "Smash Mouth"
+        "Evanescence"
       ]
     },
     {
-      "title": "Nu hvor du har brændt mig af",
+      "title": "The Fate Of Ophelia",
       "artists": [
-        "Thomas Helmig"
+        "Taylor Swift"
       ]
     },
     {
-      "title": "Through Glass",
+      "title": "Selling the Drama",
       "artists": [
-        "Stone Sour"
-      ]
-    },
-    {
-      "title": "Sweating Bullets",
-      "artists": [
-        "Megadeth"
-      ]
-    },
-    {
-      "title": "Teenage Dirtbag",
-      "artists": [
-        "Wheatus"
-      ]
-    },
-    {
-      "title": "Lost Soul",
-      "artists": [
-        "The Hu ft. Jonny Hawkins"
-      ]
-    },
-    {
-      "title": "Tinka",
-      "artists": [
-        "Burhan G and Frida Brygmann"
-      ]
-    },
-    {
-      "title": "Last Resort",
-      "artists": [
-        "Papa Roach"
-      ]
-    },
-    {
-      "title": "Vågner I Natten",
-      "artists": [
-        "Dodo and The Dodos"
-      ]
-    },
-    {
-      "title": "Something Original",
-      "artists": [
-        "Lucer"
-      ]
-    },
-    {
-      "title": "Am I Wrong",
-      "artists": [
-        "Nico and Vinz"
-      ]
-    },
-    {
-      "title": "Unforgivable Sinner",
-      "artists": [
-        "Lene Marlin"
-      ]
-    },
-    {
-      "title": "Jesus Of Suburbia",
-      "artists": [
-        "Green Day"
-      ]
-    },
-    {
-      "title": "Annihilate Me",
-      "artists": [
-        "I Prevail"
-      ]
-    },
-    {
-      "title": "With Every Heartbeat",
-      "artists": [
-        "Kleerup and Robyn"
+        "Live"
       ]
     },
     {
@@ -2481,15 +591,1239 @@
       ]
     },
     {
+      "title": "Thinking Out Loud",
+      "artists": [
+        "Ed Sheeran"
+      ]
+    },
+    {
+      "title": "Girls Just Want To Have Fun",
+      "artists": [
+        "Cyndi Lauper"
+      ]
+    },
+    {
+      "title": "Window",
+      "artists": [
+        "Foo Fighters"
+      ]
+    },
+    {
+      "title": "Play Ball",
+      "artists": [
+        "Ac/dc"
+      ]
+    },
+    {
+      "title": "Forfra Sårbar",
+      "artists": [
+        "Hugorm"
+      ]
+    },
+    {
+      "title": "You Don't Wanna Know",
+      "artists": [
+        "Aranda"
+      ]
+    },
+    {
+      "title": "Rhythm Divine",
+      "artists": [
+        "Enrique Iglesias"
+      ]
+    },
+    {
+      "title": "The Diary Of Jane",
+      "artists": [
+        "Breaking Benjamin"
+      ]
+    },
+    {
+      "title": "I'm Alive",
+      "artists": [
+        "Celine Dion"
+      ]
+    },
+    {
+      "title": "Only Human",
+      "artists": [
+        "Autumn Kings"
+      ]
+    },
+    {
+      "title": "Love The Way You Lie",
+      "artists": [
+        "Eminem and Rihanna"
+      ]
+    },
+    {
+      "title": "My Generation",
+      "artists": [
+        "Limp Bizkit"
+      ]
+    },
+    {
+      "title": "Hvorlænge Vil Du Ydmyge Dig",
+      "artists": [
+        "Danser med drenge"
+      ]
+    },
+    {
+      "title": "Holy Diver",
+      "artists": [
+        "Dio"
+      ]
+    },
+    {
+      "title": "Under Din Sne",
+      "artists": [
+        "The Minds Of 99"
+      ]
+    },
+    {
+      "title": "Dead End Ride",
+      "artists": [
+        "Mike Tramp"
+      ]
+    },
+    {
+      "title": "Thank You",
+      "artists": [
+        "Dido"
+      ]
+    },
+    {
+      "title": "God Is On A Mission",
+      "artists": [
+        "The Boy That Got Away"
+      ]
+    },
+    {
+      "title": "I'm Still Standing",
+      "artists": [
+        "Elton John"
+      ]
+    },
+    {
+      "title": "DArkSide",
+      "artists": [
+        "Bring Me The Horizon"
+      ]
+    },
+    {
+      "title": "Choosin' Texas",
+      "artists": [
+        "Ella Langley"
+      ]
+    },
+    {
+      "title": "When I Come Around",
+      "artists": [
+        "Green Day"
+      ]
+    },
+    {
+      "title": "I'd Do Anything For Love",
+      "artists": [
+        "Meat Loaf"
+      ]
+    },
+    {
+      "title": "About You",
+      "artists": [
+        "The Pretty Reckless"
+      ]
+    },
+    {
+      "title": "I'm So Excited",
+      "artists": [
+        "Pointer Sisters"
+      ]
+    },
+    {
+      "title": "Lithium",
+      "artists": [
+        "Nirvana"
+      ]
+    },
+    {
+      "title": "Rhythm Is A Dancer",
+      "artists": [
+        "Snap!"
+      ]
+    },
+    {
+      "title": "Freefall",
+      "artists": [
+        "Nothing More ft. Daughtry"
+      ]
+    },
+    {
+      "title": "The Second You Sleep",
+      "artists": [
+        "Saybia"
+      ]
+    },
+    {
+      "title": "R.i.p.",
+      "artists": [
+        "Motionless In White ft. Skylar Grey"
+      ]
+    },
+    {
+      "title": "Carry You Home",
+      "artists": [
+        "Alex Warren ft. Ella Henderson"
+      ]
+    },
+    {
+      "title": "Down The Hill",
+      "artists": [
+        "Ashes Of Billy"
+      ]
+    },
+    {
+      "title": "Pompeii",
+      "artists": [
+        "Bastille"
+      ]
+    },
+    {
+      "title": "Dani California",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ]
+    },
+    {
+      "title": "Nu hvor du har brændt mig af",
+      "artists": [
+        "Thomas Helmig"
+      ]
+    },
+    {
+      "title": "Manden Uden Hals",
+      "artists": [
+        "Skullclub"
+      ]
+    },
+    {
+      "title": "Before You Go",
+      "artists": [
+        "Lukas Graham"
+      ]
+    },
+    {
+      "title": "Sweet Little Dreamer",
+      "artists": [
+        "Junkyard Drive"
+      ]
+    },
+    {
+      "title": "Lemon Tree",
+      "artists": [
+        "Fool's Garden"
+      ]
+    },
+    {
+      "title": "Giving In",
+      "artists": [
+        "Sleep Theory"
+      ]
+    },
+    {
+      "title": "It's My Life",
+      "artists": [
+        "No Doubt"
+      ]
+    },
+    {
+      "title": "67 Seas in Your Eyes",
+      "artists": [
+        "Dizzy Mizz Lizzy"
+      ]
+    },
+    {
+      "title": "Hey Brother",
+      "artists": [
+        "Avicii"
+      ]
+    },
+    {
+      "title": "Hollywood Whore",
+      "artists": [
+        "Papa Roach"
+      ]
+    },
+    {
+      "title": "Iris",
+      "artists": [
+        "The Goo Goo Dolls"
+      ]
+    },
+    {
+      "title": "Nails In The Coffin",
+      "artists": [
+        "Five Finger Death Punch"
+      ]
+    },
+    {
+      "title": "Vil du noget?",
+      "artists": [
+        "Guldimund and Saveus"
+      ]
+    },
+    {
+      "title": "Cut Me Loose",
+      "artists": [
+        "Killswitch Engage"
+      ]
+    },
+    {
+      "title": "Kommer igen",
+      "artists": [
+        "Nik and Jay"
+      ]
+    },
+    {
+      "title": "Safe And Sound",
+      "artists": [
+        "Shinedown"
+      ]
+    },
+    {
+      "title": "Dead Memories",
+      "artists": [
+        "Slipknot"
+      ]
+    },
+    {
+      "title": "Babydoll",
+      "artists": [
+        "Jamie Miller"
+      ]
+    },
+    {
+      "title": "Ghosts",
+      "artists": [
+        "Staind"
+      ]
+    },
+    {
+      "title": "Unforgivable Sinner",
+      "artists": [
+        "Lene Marlin"
+      ]
+    },
+    {
+      "title": "Animals",
+      "artists": [
+        "Nickelback"
+      ]
+    },
+    {
+      "title": "Budapest",
+      "artists": [
+        "George Ezra"
+      ]
+    },
+    {
+      "title": "Wanted Dead Or Alive",
+      "artists": [
+        "Bon Jovi"
+      ]
+    },
+    {
+      "title": "Hungry Eyes",
+      "artists": [
+        "Eric Carmen"
+      ]
+    },
+    {
+      "title": "Painless",
+      "artists": [
+        "Fozzy"
+      ]
+    },
+    {
+      "title": "Jeg vil la' lyset brænde",
+      "artists": [
+        "Ray Dee Ohh"
+      ]
+    },
+    {
+      "title": "Chasing Ghosts",
+      "artists": [
+        "Love Adrenaline"
+      ]
+    },
+    {
+      "title": "Behind These Hazel Eyes",
+      "artists": [
+        "Kelly Clarkson"
+      ]
+    },
+    {
+      "title": "En drøm om et menneske",
+      "artists": [
+        "Aphaca"
+      ]
+    },
+    {
+      "title": "Again",
+      "artists": [
+        "Black Stone Cherry"
+      ]
+    },
+    {
+      "title": "Uanset",
+      "artists": [
+        "Rasmus Seebach"
+      ]
+    },
+    {
+      "title": "Until It Sleeps",
+      "artists": [
+        "Metallica"
+      ]
+    },
+    {
+      "title": "Love Changes",
+      "artists": [
+        "Climie Fischer"
+      ]
+    },
+    {
+      "title": "Dominate",
+      "artists": [
+        "Three Days Grace"
+      ]
+    },
+    {
+      "title": "Lille Hus I Jylland",
+      "artists": [
+        "Albert Heath ft. Dahlin"
+      ]
+    },
+    {
+      "title": "Spoonman",
+      "artists": [
+        "Soundgarden"
+      ]
+    },
+    {
+      "title": "Kys bruden",
+      "artists": [
+        "TV-2"
+      ]
+    },
+    {
+      "title": "Break Me Down",
+      "artists": [
+        "Tim Montana"
+      ]
+    },
+    {
+      "title": "So What",
+      "artists": [
+        "P!nk"
+      ]
+    },
+    {
+      "title": "Nevermore",
+      "artists": [
+        "Siamese"
+      ]
+    },
+    {
+      "title": "Counting Stars",
+      "artists": [
+        "OneRepublic"
+      ]
+    },
+    {
+      "title": "The Spider",
+      "artists": [
+        "Blitzkrieg"
+      ]
+    },
+    {
+      "title": "Breaking the Habit",
+      "artists": [
+        "Linkin Park"
+      ]
+    },
+    {
+      "title": "Please Forgive Me",
+      "artists": [
+        "Bryan Adams"
+      ]
+    },
+    {
+      "title": "Kogeplade",
+      "artists": [
+        "Katinka"
+      ]
+    },
+    {
+      "title": "The Messenger",
+      "artists": [
+        "Electric Guitars"
+      ]
+    },
+    {
+      "title": "Viva La Vida",
+      "artists": [
+        "Coldplay"
+      ]
+    },
+    {
+      "title": "Let Me Live My Life",
+      "artists": [
+        "Saint Asonia"
+      ]
+    },
+    {
+      "title": "I Still Haven't Found What I'm Looking For",
+      "artists": [
+        "U2"
+      ]
+    },
+    {
+      "title": "Buried In Bloom",
+      "artists": [
+        "H.e.r.o."
+      ]
+    },
+    {
+      "title": "Boston",
+      "artists": [
+        "Stella Lefty"
+      ]
+    },
+    {
+      "title": "Mama, I'm Coming Home",
+      "artists": [
+        "Ozzy Osbourne"
+      ]
+    },
+    {
+      "title": "Fading Like A Flower",
+      "artists": [
+        "Roxette"
+      ]
+    },
+    {
+      "title": "Blood Bound",
+      "artists": [
+        "HammerFall"
+      ]
+    },
+    {
+      "title": "Kom tilbage nu",
+      "artists": [
+        "Danseorkestret"
+      ]
+    },
+    {
+      "title": "Machine",
+      "artists": [
+        "Architects"
+      ]
+    },
+    {
+      "title": "Losing My Religion",
+      "artists": [
+        "R.E.M"
+      ]
+    },
+    {
+      "title": "Mind Your Manners",
+      "artists": [
+        "Slash ft. Myles Kennedy and The Conspirators"
+      ]
+    },
+    {
+      "title": "This Land",
+      "artists": [
+        "Des Rocs"
+      ]
+    },
+    {
+      "title": "Fighter",
+      "artists": [
+        "Christina Aguilera"
+      ]
+    },
+    {
+      "title": "Toxicity",
+      "artists": [
+        "System Of A Down"
+      ]
+    },
+    {
+      "title": "Cold Heart",
+      "artists": [
+        "Elton John and Dua Lipa"
+      ]
+    },
+    {
+      "title": "Someone Like You",
+      "artists": [
+        "Adele"
+      ]
+    },
+    {
+      "title": "Cryogen",
+      "artists": [
+        "Muse"
+      ]
+    },
+    {
+      "title": "Giv Mig Hvad Du Har",
+      "artists": [
+        "Dodo and The Dodos"
+      ]
+    },
+    {
+      "title": "The Garden's Tale",
+      "artists": [
+        "Volbeat ft. Johan Olsen"
+      ]
+    },
+    {
+      "title": "Emerald Eyes",
+      "artists": [
+        "Alex Warren"
+      ]
+    },
+    {
+      "title": "Life Is A Flower",
+      "artists": [
+        "Ace Of Base"
+      ]
+    },
+    {
+      "title": "Whataya Want From Me",
+      "artists": [
+        "Adam Lambert"
+      ]
+    },
+    {
+      "title": "Seventh Son Of A Seventh Son",
+      "artists": [
+        "Iron Maiden"
+      ]
+    },
+    {
+      "title": "Børn af natten",
+      "artists": [
+        "Panamah"
+      ]
+    },
+    {
+      "title": "Deutschland",
+      "artists": [
+        "Rammstein"
+      ]
+    },
+    {
+      "title": "Crazy",
+      "artists": [
+        "Britney Spears"
+      ]
+    },
+    {
+      "title": "Cold",
+      "artists": [
+        "Dead Poet Society"
+      ]
+    },
+    {
+      "title": "Føles Godt",
+      "artists": [
+        "Uro ft. Mekdes"
+      ]
+    },
+    {
+      "title": "It Wasn't Me",
+      "artists": [
+        "Shaggy"
+      ]
+    },
+    {
+      "title": "Psycho",
+      "artists": [
+        "Asking Alexandria"
+      ]
+    },
+    {
+      "title": "Everything About You",
+      "artists": [
+        "Ugly Kid Joe"
+      ]
+    },
+    {
+      "title": "Mine øjne de skal se",
+      "artists": [
+        "Lis Sørensen"
+      ]
+    },
+    {
+      "title": "Mr. Know It All",
+      "artists": [
+        "Teddy Swims"
+      ]
+    },
+    {
+      "title": "I Want To Believe",
+      "artists": [
+        "In This Moment ft. Dayseeker"
+      ]
+    },
+    {
       "title": "En som dig",
       "artists": [
         "Back to Back"
       ]
     },
     {
-      "title": "Heroin",
+      "title": "a n n 1 h 1 l a t 1 0 n",
       "artists": [
-        "Badflower"
+        "Starset"
+      ]
+    },
+    {
+      "title": "What A Life",
+      "artists": [
+        "Scarlet Pleasure"
+      ]
+    },
+    {
+      "title": "How Do I Say Goodbye",
+      "artists": [
+        "Dean Lewis"
+      ]
+    },
+    {
+      "title": "Even Flow",
+      "artists": [
+        "Pearl Jam"
+      ]
+    },
+    {
+      "title": "Moonlight Shadow",
+      "artists": [
+        "Mike Oldfield and Maggie Reilly"
+      ]
+    },
+    {
+      "title": "American Idiot",
+      "artists": [
+        "Green Day"
+      ]
+    },
+    {
+      "title": "Mexico ligger i Spanien",
+      "artists": [
+        "Nephew"
+      ]
+    },
+    {
+      "title": "I Knew It, I Knew You",
+      "artists": [
+        "Taylor Swift"
+      ]
+    },
+    {
+      "title": "End Of You",
+      "artists": [
+        "Poppy, Amy Lee and Courtney LaPlante"
+      ]
+    },
+    {
+      "title": "My Hero",
+      "artists": [
+        "Foo Fighters"
+      ]
+    },
+    {
+      "title": "Stolen Dance",
+      "artists": [
+        "Milky Chance"
+      ]
+    },
+    {
+      "title": "I Would If I Could but I Can't",
+      "artists": [
+        "Dizzy Mizz Lizzy"
+      ]
+    },
+    {
+      "title": "Cannonball",
+      "artists": [
+        "Damien Rice"
+      ]
+    },
+    {
+      "title": "Rattle The Cage",
+      "artists": [
+        "Nickelback ft. John 5"
+      ]
+    },
+    {
+      "title": "They Don't Care About Us",
+      "artists": [
+        "Michael Jackson"
+      ]
+    },
+    {
+      "title": "By The Way",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ]
+    },
+    {
+      "title": "Unhealthy",
+      "artists": [
+        "Anne-Marie ft. Shania Twain"
+      ]
+    },
+    {
+      "title": "Tearaway",
+      "artists": [
+        "Junkyard Drive"
+      ]
+    },
+    {
+      "title": "The Final Countdown",
+      "artists": [
+        "Europe"
+      ]
+    },
+    {
+      "title": "Cut",
+      "artists": [
+        "Black Veil Brides ft. Lilith Czar"
+      ]
+    },
+    {
+      "title": "Inner Smile",
+      "artists": [
+        "Texas"
+      ]
+    },
+    {
+      "title": "Every Rose Has It's Thorn",
+      "artists": [
+        "Poison"
+      ]
+    },
+    {
+      "title": "Last Resort",
+      "artists": [
+        "Papa Roach"
+      ]
+    },
+    {
+      "title": "Væk Mig",
+      "artists": [
+        "Ray Dee Ohh"
+      ]
+    },
+    {
+      "title": "Hardwired",
+      "artists": [
+        "Metallica"
+      ]
+    },
+    {
+      "title": "Memories",
+      "artists": [
+        "Maroon 5"
+      ]
+    },
+    {
+      "title": "Beautiful Again",
+      "artists": [
+        "Beartooth"
+      ]
+    },
+    {
+      "title": "Stargazing",
+      "artists": [
+        "Myles Smith"
+      ]
+    },
+    {
+      "title": "Eye Of The Tiger",
+      "artists": [
+        "Survivor"
+      ]
+    },
+    {
+      "title": "Heathen",
+      "artists": [
+        "Odd Palace"
+      ]
+    },
+    {
+      "title": "Supreme",
+      "artists": [
+        "Robbie Williams"
+      ]
+    },
+    {
+      "title": "Filters",
+      "artists": [
+        "Shallow Side ft. Elias Soriano"
+      ]
+    },
+    {
+      "title": "Time Is Never Wasted",
+      "artists": [
+        "Thundermother"
+      ]
+    },
+    {
+      "title": "When You're Gone",
+      "artists": [
+        "Bryan Adams ft. Melanie C"
+      ]
+    },
+    {
+      "title": "Raise Your Glass",
+      "artists": [
+        "P!nk"
+      ]
+    },
+    {
+      "title": "Blame It On The Boom Boom",
+      "artists": [
+        "Black Stone Cherry"
+      ]
+    },
+    {
+      "title": "Because Of You",
+      "artists": [
+        "Kelly Clarkson"
+      ]
+    },
+    {
+      "title": "Flying Blind",
+      "artists": [
+        "Slash ft. Myles Kennedy and The Conspirators"
+      ]
+    },
+    {
+      "title": "Sitting Down Here",
+      "artists": [
+        "Lene Marlin"
+      ]
+    },
+    {
+      "title": "Belong Together",
+      "artists": [
+        "Mark Ambor"
+      ]
+    },
+    {
+      "title": "Keep Away",
+      "artists": [
+        "Godsmack"
+      ]
+    },
+    {
+      "title": "Bag duggede ruder",
+      "artists": [
+        "TV-2"
+      ]
+    },
+    {
+      "title": "Black Stars",
+      "artists": [
+        "The Smashing Pumpkins"
+      ]
+    },
+    {
+      "title": "In The Shadows",
+      "artists": [
+        "The Rasmus"
+      ]
+    },
+    {
+      "title": "Cold Hard Bitch",
+      "artists": [
+        "Jet"
+      ]
+    },
+    {
+      "title": "Drown",
+      "artists": [
+        "Siamese"
+      ]
+    },
+    {
+      "title": "Joyride",
+      "artists": [
+        "Roxette"
+      ]
+    },
+    {
+      "title": "Rape Me",
+      "artists": [
+        "Nirvana"
+      ]
+    },
+    {
+      "title": "Throne",
+      "artists": [
+        "Bring Me The Horizon"
+      ]
+    },
+    {
+      "title": "Paradise",
+      "artists": [
+        "Coldplay"
+      ]
+    },
+    {
+      "title": "Maneater",
+      "artists": [
+        "Hall and Oates"
+      ]
+    },
+    {
+      "title": "Knights Of Cydonia",
+      "artists": [
+        "Muse"
+      ]
+    },
+    {
+      "title": "Dancing In The Moonlight",
+      "artists": [
+        "Toploader"
+      ]
+    },
+    {
+      "title": "Rise",
+      "artists": [
+        "Defecto"
+      ]
+    },
+    {
+      "title": "Last Breath",
+      "artists": [
+        "Nevertel"
+      ]
+    },
+    {
+      "title": "I'll Be There For You",
+      "artists": [
+        "The Rembrandts"
+      ]
+    },
+    {
+      "title": "Looks That Kill",
+      "artists": [
+        "Motley Crue"
+      ]
+    },
+    {
+      "title": "Happy Home",
+      "artists": [
+        "Hedegaard ft. Lukas Graham"
+      ]
+    },
+    {
+      "title": "Be Yourself",
+      "artists": [
+        "Audioslave"
+      ]
+    },
+    {
+      "title": "Without Me",
+      "artists": [
+        "eminem"
+      ]
+    },
+    {
+      "title": "Sweat",
+      "artists": [
+        "Inner Circle"
+      ]
+    },
+    {
+      "title": "Stick To Your Guns",
+      "artists": [
+        "Sick Puppies"
+      ]
+    },
+    {
+      "title": "Portugal",
+      "artists": [
+        "Benjamin Hav"
+      ]
+    },
+    {
+      "title": "Basket Case",
+      "artists": [
+        "Green Day"
+      ]
+    },
+    {
+      "title": "You're The Voice",
+      "artists": [
+        "John Farnham"
+      ]
+    },
+    {
+      "title": "Break Stuff",
+      "artists": [
+        "Limp Bizkit"
+      ]
+    },
+    {
+      "title": "Your Favorite Toy",
+      "artists": [
+        "Foo Fighters"
+      ]
+    },
+    {
+      "title": "Igen & igen &",
+      "artists": [
+        "Nephew"
+      ]
+    },
+    {
+      "title": "Lux Æterna",
+      "artists": [
+        "Metallica"
+      ]
+    },
+    {
+      "title": "Bite My Tongue",
+      "artists": [
+        "The Warning"
+      ]
+    },
+    {
+      "title": "Ironic",
+      "artists": [
+        "Alanis Morissette"
+      ]
+    },
+    {
+      "title": "Sound Of Madness",
+      "artists": [
+        "Shinedown"
+      ]
+    },
+    {
+      "title": "Love Yourself",
+      "artists": [
+        "Justin Bieber"
+      ]
+    },
+    {
+      "title": "Always On The Run",
+      "artists": [
+        "Lenny Kravitz"
+      ]
+    },
+    {
+      "title": "Some Say",
+      "artists": [
+        "Nea"
+      ]
+    },
+    {
+      "title": "Smooth Criminal",
+      "artists": [
+        "Michael Jackson"
+      ]
+    },
+    {
+      "title": "Stormwatcher",
+      "artists": [
+        "Tony Iommi ft. Jorn"
+      ]
+    },
+    {
+      "title": "Drømmer Jeg?",
+      "artists": [
+        "Johnny Deluxe ft. Anna Nordell"
+      ]
+    },
+    {
+      "title": "In The End",
+      "artists": [
+        "Linkin Park"
+      ]
+    },
+    {
+      "title": "Saw You Dancing",
+      "artists": [
+        "Jonah Blacksmith ft. Mekdes"
+      ]
+    },
+    {
+      "title": "Duél",
+      "artists": [
+        "Jinjer"
+      ]
+    },
+    {
+      "title": "As Long As You Love Me",
+      "artists": [
+        "Backstreet Boys"
+      ]
+    },
+    {
+      "title": "Malibu",
+      "artists": [
+        "Hole"
+      ]
+    },
+    {
+      "title": "Sweet But Psycho",
+      "artists": [
+        "Ava Max"
+      ]
+    },
+    {
+      "title": "Someone Else",
+      "artists": [
+        "Black Oak County"
+      ]
+    },
+    {
+      "title": "Back to the 80's",
+      "artists": [
+        "Aqua"
+      ]
+    },
+    {
+      "title": "Love Is a Loser's Game",
+      "artists": [
+        "Dizzy Mizz Lizzy"
+      ]
+    },
+    {
+      "title": "Nice To Meet You",
+      "artists": [
+        "Myles Smith"
+      ]
+    },
+    {
+      "title": "Burn It To The Ground",
+      "artists": [
+        "Nickelback"
+      ]
+    },
+    {
+      "title": "Hate This Song",
+      "artists": [
+        "All Time Low and I Prevail"
       ]
     },
     {
@@ -2499,15 +1833,471 @@
       ]
     },
     {
-      "title": "Best Of You",
+      "title": "Sleepwalker",
       "artists": [
-        "Foo Fighters"
+        "President"
       ]
     },
     {
-      "title": "Malene",
+      "title": "Follow Me",
       "artists": [
-        "Sys Bjerre"
+        "Uncle Kracker"
+      ]
+    },
+    {
+      "title": "I Won't Cut My Hair",
+      "artists": [
+        "D-A-D"
+      ]
+    },
+    {
+      "title": "Truly Madly Deeply",
+      "artists": [
+        "Savage Garden"
+      ]
+    },
+    {
+      "title": "Can't Stop",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ]
+    },
+    {
+      "title": "Stitches",
+      "artists": [
+        "Shawn Mendes"
+      ]
+    },
+    {
+      "title": "Wildfire",
+      "artists": [
+        "Fortune Teller"
+      ]
+    },
+    {
+      "title": "Siggimund Blue",
+      "artists": [
+        "Sort Sol"
+      ]
+    },
+    {
+      "title": "Den Jeg Elsker, Elsker Jeg",
+      "artists": [
+        "Søs Fenger and Thomas Helmig"
+      ]
+    },
+    {
+      "title": "Teenage Dirtbag",
+      "artists": [
+        "Wheatus"
+      ]
+    },
+    {
+      "title": "It's Been Awhile",
+      "artists": [
+        "Staind"
+      ]
+    },
+    {
+      "title": "Eye Of The Storm",
+      "artists": [
+        "Five Finger Death Punch"
+      ]
+    },
+    {
+      "title": "Breakfast At Tiffany's",
+      "artists": [
+        "Deep Blue Something"
+      ]
+    },
+    {
+      "title": "Starry Skies",
+      "artists": [
+        "Kalamity Kills ft. Aaron Gillespie and Underoath"
+      ]
+    },
+    {
+      "title": "Cheap Thrills",
+      "artists": [
+        "Sia ft. Sean Paul"
+      ]
+    },
+    {
+      "title": "De første kærester på månen",
+      "artists": [
+        "TV-2"
+      ]
+    },
+    {
+      "title": "Nemo",
+      "artists": [
+        "Nightwish"
+      ]
+    },
+    {
+      "title": "All Star",
+      "artists": [
+        "Smash Mouth"
+      ]
+    },
+    {
+      "title": "Falling Apart",
+      "artists": [
+        "Papa Roach"
+      ]
+    },
+    {
+      "title": "Hero Of The Day",
+      "artists": [
+        "Metallica"
+      ]
+    },
+    {
+      "title": "Speed Of Sound",
+      "artists": [
+        "Coldplay"
+      ]
+    },
+    {
+      "title": "Torn",
+      "artists": [
+        "Natalie Imbruglia"
+      ]
+    },
+    {
+      "title": "Chop Suey!",
+      "artists": [
+        "System Of A Down"
+      ]
+    },
+    {
+      "title": "Demons",
+      "artists": [
+        "Imagine Dragons"
+      ]
+    },
+    {
+      "title": "Like A Woman Can",
+      "artists": [
+        "Halestorm"
+      ]
+    },
+    {
+      "title": "Alive",
+      "artists": [
+        "P.o.d."
+      ]
+    },
+    {
+      "title": "Got My Mind Set On You",
+      "artists": [
+        "George Harrison"
+      ]
+    },
+    {
+      "title": "Under The Surface",
+      "artists": [
+        "Shotgun Revolution"
+      ]
+    },
+    {
+      "title": "Patience",
+      "artists": [
+        "Take That"
+      ]
+    },
+    {
+      "title": "Efterår",
+      "artists": [
+        "Ray Dee Ohh"
+      ]
+    },
+    {
+      "title": "Foolin'",
+      "artists": [
+        "Def Leppard"
+      ]
+    },
+    {
+      "title": "Øde ø",
+      "artists": [
+        "Rasmus Seebach"
+      ]
+    },
+    {
+      "title": "A Thousand Miles",
+      "artists": [
+        "Vanessa Carlton"
+      ]
+    },
+    {
+      "title": "Small Batch Whiskey",
+      "artists": [
+        "Art of Anarchy"
+      ]
+    },
+    {
+      "title": "Believe",
+      "artists": [
+        "Cher"
+      ]
+    },
+    {
+      "title": "Sweet Dreams",
+      "artists": [
+        "Eurythmics"
+      ]
+    },
+    {
+      "title": "Cemetery Gates",
+      "artists": [
+        "Pantera"
+      ]
+    },
+    {
+      "title": "Just Like a Pill",
+      "artists": [
+        "P!nk"
+      ]
+    },
+    {
+      "title": "Get The Fuck Out Of My Mind",
+      "artists": [
+        "Tim Christensen"
+      ]
+    },
+    {
+      "title": "I Want It That Way",
+      "artists": [
+        "Backstreet Boys"
+      ]
+    },
+    {
+      "title": "Lost All Control",
+      "artists": [
+        "Seether"
+      ]
+    },
+    {
+      "title": "City Of The Dead",
+      "artists": [
+        "Hollywood Undead"
+      ]
+    },
+    {
+      "title": "The Real Slim Shady",
+      "artists": [
+        "eminem"
+      ]
+    },
+    {
+      "title": "Bad",
+      "artists": [
+        "Michael Jackson"
+      ]
+    },
+    {
+      "title": "Anastasia",
+      "artists": [
+        "Slash ft. Myles Kennedy and The Conspirators"
+      ]
+    },
+    {
+      "title": "That's The Way It Is",
+      "artists": [
+        "Celine Dion"
+      ]
+    },
+    {
+      "title": "Symphony Of Destruction",
+      "artists": [
+        "Megadeth"
+      ]
+    },
+    {
+      "title": "Bring Me To Life",
+      "artists": [
+        "Evanescence"
+      ]
+    },
+    {
+      "title": "Mourning",
+      "artists": [
+        "Spiritbox"
+      ]
+    },
+    {
+      "title": "Wake Me Up Before You GoGo",
+      "artists": [
+        "Wham!"
+      ]
+    },
+    {
+      "title": "Life is Beautiful",
+      "artists": [
+        "Sixx:A.M."
+      ]
+    },
+    {
+      "title": "Everyday Is Saturday Night",
+      "artists": [
+        "Danko Jones"
+      ]
+    },
+    {
+      "title": "Kiss Me",
+      "artists": [
+        "Sixpence None The Richer"
+      ]
+    },
+    {
+      "title": "Heart-shaped Box",
+      "artists": [
+        "Nirvana"
+      ]
+    },
+    {
+      "title": "Novembervej",
+      "artists": [
+        "Nik and Jay"
+      ]
+    },
+    {
+      "title": "Swing It",
+      "artists": [
+        "Phil Campbell ft. Alice Cooper"
+      ]
+    },
+    {
+      "title": "Hvis du forstod",
+      "artists": [
+        "Sanne Salomonsen"
+      ]
+    },
+    {
+      "title": "Somewhere I Belong",
+      "artists": [
+        "Linkin Park"
+      ]
+    },
+    {
+      "title": "Nothing Else Matters",
+      "artists": [
+        "Metallica"
+      ]
+    },
+    {
+      "title": "Avalanche",
+      "artists": [
+        "H.e.r.o."
+      ]
+    },
+    {
+      "title": "Superstar",
+      "artists": [
+        "Christine Milton"
+      ]
+    },
+    {
+      "title": "Blame It On Me",
+      "artists": [
+        "George Ezra"
+      ]
+    },
+    {
+      "title": "Last Day Under The Sun",
+      "artists": [
+        "Volbeat"
+      ]
+    },
+    {
+      "title": "Dancing In The Dark",
+      "artists": [
+        "Bruce Springsteen"
+      ]
+    },
+    {
+      "title": "Midlife Crisis",
+      "artists": [
+        "Faith No More"
+      ]
+    },
+    {
+      "title": "Crazy",
+      "artists": [
+        "Seal"
+      ]
+    },
+    {
+      "title": "Where Is The Love",
+      "artists": [
+        "Black Eyed Peas"
+      ]
+    },
+    {
+      "title": "Tell Me Baby",
+      "artists": [
+        "Red Hot Chili Peppers"
+      ]
+    },
+    {
+      "title": "Greed",
+      "artists": [
+        "Royale Lynn"
+      ]
+    },
+    {
+      "title": "Under Pressure",
+      "artists": [
+        "Queen and David Bowie"
+      ]
+    },
+    {
+      "title": "Jesus He Knows Me",
+      "artists": [
+        "Genesis"
+      ]
+    },
+    {
+      "title": "In Too Deep",
+      "artists": [
+        "Sum 41"
+      ]
+    },
+    {
+      "title": "Hello",
+      "artists": [
+        "Adele"
+      ]
+    },
+    {
+      "title": "Damn You!",
+      "artists": [
+        "Tygers Of Pan Tang"
+      ]
+    },
+    {
+      "title": "Running Up That Hill",
+      "artists": [
+        "Kate Bush"
+      ]
+    },
+    {
+      "title": "What's My Age Again?",
+      "artists": [
+        "Blink-182"
+      ]
+    },
+    {
+      "title": "That Don't Impress Me Much",
+      "artists": [
+        "Shania Twain"
+      ]
+    },
+    {
+      "title": "Stop And Stare",
+      "artists": [
+        "OneRepublic"
       ]
     }
   ]
